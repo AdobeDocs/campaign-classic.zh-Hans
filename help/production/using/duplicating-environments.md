@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >资源包导出中要导出的行数为1000行。 如果选项数或外部帐户数超过1000，则必须执行多次导出。
 > 
->有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"}（Campaign v8文档）。
+>有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"}（Campaign v8文档）。
 
 >[!NOTE]
 >

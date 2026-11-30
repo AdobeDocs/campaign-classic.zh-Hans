@@ -54,9 +54,9 @@ ht-degree: 23%
 
 >[!NOTE]
 >
->作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解如何导出、导入和管理数据包以及组织数据包的最佳实践，请参阅[使用数据包](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"}（Campaign v8文档）。
+>作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解如何导出、导入和管理数据包以及组织数据包的最佳实践，请参阅[使用数据包](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/packages){target="_blank"}（Campaign v8文档）。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/packages){target="_blank"}
 
 ## 安装内置软件包 {#installing-a-standard-package}
 
