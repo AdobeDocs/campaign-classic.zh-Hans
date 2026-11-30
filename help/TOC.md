@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 产品文档。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1217'
 ht-degree: 96%
 ---
 
@@ -34,11 +34,9 @@ ht-degree: 96%
     + [版本升级](platform/using/faq-build-upgrade.md)
   + 隐私 {#privacy}
     + [隐私和同意](platform/using/privacy-and-recommendations.md)
-    + [隐私管理](platform/using/privacy-management.md)
     + 隐私请求 {#privacy-requests}
       + [创建和管理隐私请求](platform/using/privacy-requests-ui.md)
       + [自动隐私请求流程](platform/using/privacy-requests-api.md)
-    + [选择禁用个人信息销售](platform/using/privacy-requests-ccpa.md)
   + 轮廓管理 {#profile-management}
     + [关于轮廓](platform/using/about-profiles.md)
     + [更新数据](platform/using/updating-data.md)
