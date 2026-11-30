@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1813'
-ht-degree: 97%
+source-wordcount: '1846'
+ht-degree: 95%
 ---
 # 已弃用和已移除的功能 {#deprecated-and-removed-features}
 
@@ -129,7 +129,7 @@ Adobe 不断评估产品功能，以确定应用更现代的功能替换的旧�
   <tr>
   <td>OAuth 身份验证（OAuth 和 JWT）<br></td>
   <td><p> 已更改最初基于 OAUTH 身份验证设置、用于访问管道的触发器集成身份验证现已移至 Adobe I/O。Campaign 20.3 版本已弃用此身份验证模式。<p>
-  <p>如果正在使用触发器集成，请在<a href="../../integrations/using/about-triggers.md#implement">本页</a>了解如何调整实施。</p> 
+  <p>如果您使用触发器集成，请在此页面</a>中了解如何调整实施<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">（Campaign v8文档）。</p> 
   <p>有关 Oauth 身份验证折旧的详细信息，请参阅此<a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">页面</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
@@ -143,7 +143,7 @@ Adobe 不断评估产品功能，以确定应用更现代的功能替换的旧�
   </tr>
   <tr>
   <td>Demdex 域<br></td>
-  <td><p> 从Campaign 21.1.3版本开始，不再使用用于将受众导入和导出到Adobe CX Enterprise的demdex域。 <a href="../../integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md">了解详情</a></p> 
+  <td><p> 从Campaign 21.1.3版本开始，不再使用用于将受众导入和导出到Adobe CX Enterprise的demdex域。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">了解详情</a>（Campaign v8 文档）</p> 
   </td>
   </tr>
    <tr> 

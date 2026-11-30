@@ -8,10 +8,10 @@ user-guide-description: Adobe Campaign Classic v7 产品文档。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
 workflow-type: tm+mt
-source-wordcount: '1350'
-ht-degree: 97%
+source-wordcount: '1227'
+ht-degree: 96%
 ---
 
 # Adobe Campaign Classic v7 文档 {#using}
@@ -42,16 +42,7 @@ ht-degree: 97%
   + 轮廓管理 {#profile-management}
     + [关于轮廓](platform/using/about-profiles.md)
     + [更新数据](platform/using/updating-data.md)
-  + 导入和导出数据 {#importing-and-exporting-data}
-    + 创建通用导入和导出 {#generic-imports-exports}
-      + [监测作业执行](platform/using/monitoring-jobs-execution.md)
-      + [通用导入范例](platform/using/import-operations-samples.md)
-    + 管理数据加密和压缩 {#managing-data-encryption-compression}
-      + [在处理之前解压缩或解密文件](platform/using/unzip-decrypt.md)
-      + [在处理之前压缩或加密文件](platform/using/zip-encrypt.md)
-    + 最佳实践和故障排除 {#best-practices}
-      + [导入和导出最佳实践](platform/using/import-export-best-practices.md)
-      + [SFTP 服务器最佳实践和故障排除](platform/using/sftp-server-usage.md)
+  + [导入和导出数据](platform/using/import-and-export-data.md)
   + 权限 {#permissions}
     + [权限快速入门](platform/using/access-management.md)
     + 本机身份验证（旧版） {#native}
@@ -269,14 +260,6 @@ ht-degree: 97%
     + [编辑探索工具层级](configuration/using/edition.md)
   + 使用自定义收件人表格 {#use-a-custom-recipient-table}
     + [关于自定义收件人表](configuration/using/about-custom-recipient-table.md)
-    + [架构特性](configuration/using/schema-characteristics.md)
-    + [目标映射](configuration/using/target-mapping.md)
-    + [配置接口](configuration/using/configuring-the-interface.md)
-    + [种子地址](configuration/using/seed-addresses.md)
-    + [创建过滤器](configuration/using/creating-filters.md)
-    + [使用工作流创建轮廓列表](configuration/using/creating-a-profile-list-with-a-workflow.md)
-    + [管理工作流](configuration/using/managing-workflows.md)
-    + [管理报告](configuration/using/managing-reports.md)
   + 设置 Web 跟踪 {#setting-up-web-tracking}
     + [关于 Web 跟踪](configuration/using/about-web-tracking.md)
     + [Web 跟踪模式](configuration/using/web-tracking-mode.md)
@@ -391,12 +374,6 @@ ht-degree: 97%
 + 与[!DNL Adobe CX Enterprise]集成 {#integrating-with-adobe-experience-cloud}
   + [Campaign 集成入门](integrations/using/about-campaign-integrations.md)
   + [创建您的 Adobe 技术帐户](integrations/using/oauth-technical-account.md)
-  + Adobe Experience Cloud Triggers {#experience-triggers}
-    + [使用  [!DNL Experience Cloud Triggers]](integrations/using/about-triggers.md)
-    + [配置管道](integrations/using/configuring-pipeline.md)
-    + [为自定义实施配置事件](integrations/using/events.md)
-    + [管道监测](integrations/using/pipeline-monitoring.md)
-    + [管道故障排除](integrations/using/pipeline-troubleshooting.md)
   + Adobe Experience Platform Sources 与 Destinations {#aep-sources-destinations}
     + [使用源和目标](integrations/using/get-started-sources-destinations.md)
     + [将 Adobe Experience Platform 受众引入 Campaign](integrations/using/ingest-aep-data.md)
@@ -404,20 +381,7 @@ ht-degree: 97%
   + Adobe Analytics Connector{#analytics-connector}
     + [Adobe Analytics Connector 入门](integrations/using/gs-aa.md)
     + [Adobe Analytics Connector 配置](integrations/using/adobe-analytics-provisioning.md)
-  + 受众共享 {#audience-sharing}
-    + [与  [!DNL Adobe CX Enterprise] 共享受众](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-    + [向 Adobe 提交请求](integrations/using/submitting-request-to-adobe.md)
-    + [在  [!DNL Adobe Campaign] 中配置共享受众集成](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-    + {hide-from-toc}[故障排除](integrations/using/integrations-troubleshooting.md)
-    + [导入和导出受众](integrations/using/importing-and-exporting-audiences.md)
-  + 资源共享 {#asset-sharing}
-    + [与  [!DNL Adobe CX Enterprise] 共享资源](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-    + [配置对  [!DNL Assets] 的访问](integrations/using/configuring-access-to-assets.md)
-    + [插入共享资源](integrations/using/inserting-a-shared-asset.md)
-  + Adobe Experience Manager {#adobe-experience-manager}
-    + [配置集成](integrations/using/configuring-the-integration.md)
-  + Adobe Target {#adobe-target}
-    + [配置与  [!DNL Adobe Target] 的集成](integrations/using/configuring-the-integration-with-adobe-target.md)
+  + [其他v7集成特性](integrations/using/other-v7-specificities.md)
 + 与社交媒体集成 {#integrating-with-social-media}
   + [关于社交媒体营销](social/using/about-social-marketing.md)
 + 技术说明 {#technotes}
