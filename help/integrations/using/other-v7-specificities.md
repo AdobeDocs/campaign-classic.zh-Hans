@@ -44,11 +44,11 @@ ht-degree: 1%
 ---
 # 其他v7集成特性 {#other-v7-specificities}
 
-以下集成是Campaign v7和v8的常见集成。 这些规则在[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}中有记录。 本页介绍仅适用于内部部署和混合部署的内容。
+以下集成是Campaign v7和v8的常见集成。 这些规则在[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/integration){target="_blank"}中有记录。 本页介绍仅适用于内部部署和混合部署的内容。
 
 ## Experience Cloud触发器 {#triggers}
 
-有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}。
+有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}。
 
 以下是内部部署和混合部署的特性：
 
@@ -69,7 +69,7 @@ ht-degree: 1%
 
 ## Adobe Experience Manager {#aem}
 
-有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}。
+有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}。
 
 以下是内部部署和混合部署的特性：
 
@@ -93,17 +93,17 @@ ht-degree: 1%
 
 1. 在编辑窗口中，选择要添加图像的选项：
 
-   * 如果您使用[标准编辑模式](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html#adding-images){target="_blank"}，请选择&#x200B;**[!UICONTROL Image]** > **[!UICONTROL Select a shared asset]**。
+   * 如果您使用[标准编辑模式](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html?lang=zh-Hans#adding-images){target="_blank"}，请选择&#x200B;**[!UICONTROL Image]** > **[!UICONTROL Select a shared asset]**。
 
      ![](assets/dam_insert_image_standard.png)
 
-   * 如果您使用[高级编辑模式](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} （Campaign v8文档） (DCE)，请转到图像块，然后通过上下文菜单选择&#x200B;**[!UICONTROL Select a shared asset]**。
+   * 如果您使用[高级编辑模式](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} （Campaign v8文档） (DCE)，请转到图像块，然后通过上下文菜单选择&#x200B;**[!UICONTROL Select a shared asset]**。
 
      ![](assets/dam_insert_image_dce.png)
 
      >[!NOTE]
      >
-     >使用DCE时，无法在[Web访问](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"}（Campaign v8文档）中插入来自Adobe Campaign的共享图像。
+     >使用DCE时，无法在[Web访问](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"}（Campaign v8文档）中插入来自Adobe Campaign的共享图像。
 
 1. 在打开的选择窗口中，选择一个图像，然后进行确认。
 
@@ -113,11 +113,11 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->如果与Adobe Target集成，则可以将共享图像用作默认图像。 请参阅[此页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}（Campaign v8文档）。
+>如果与Adobe Target集成，则可以将共享图像用作默认图像。 请参阅[此页面](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}（Campaign v8文档）。
 
 ## Adobe Target {#target}
 
-有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}。
+有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}。
 
 以下是内部部署和混合部署的特性：
 
@@ -148,7 +148,7 @@ ht-degree: 1%
 
 ## 受众共享 {#audience-sharing}
 
-有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}。
+有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}。
 
 以下是内部部署和混合部署的特性：
 

@@ -95,7 +95,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 * **[!UICONTROL Operating Systems]**&#x200B;报告
 
-  要确定每个操作系统和每个版本的访客比例，请使用此报表。 [阅读更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}（Campaign v8 文档）。
+  要确定每个操作系统和每个版本的访客比例，请使用此报表。 [阅读更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}（Campaign v8 文档）。
 
   您可以查看每个操作系统的访客相对于访客总数的细分情况。
 
@@ -107,7 +107,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 * **[!UICONTROL Breakdown of opens]**&#x200B;报告
 
-  要确定每个操作系统的电子邮件打开比例，请使用此报表。 [阅读更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}（Campaign v8 文档）。
+  要确定每个操作系统的电子邮件打开比例，请使用此报表。 [阅读更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}（Campaign v8 文档）。
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -127,7 +127,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
   ![](assets/identify-email-open-tracking-2.png)
 
-* 您可以使用预定义过滤器。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}。
+* 您可以使用预定义过滤器。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=zh-Hans){target="_blank"}。
 
   ![](assets/identify-email-open-tracking-3.png)
 
@@ -172,7 +172,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 >
 >我们强烈建议您在非生产环境中测试和验证此包。
 
-下载[示例包](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)并安装它。 [了解详情](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"}（Campaign v8文档）。
+下载[示例包](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)并安装它。 [了解详情](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"}（Campaign v8文档）。
 
 安装资源包后，您可以从实例中包含现成技术工作流的文件夹访问工作流：
 
