@@ -32,9 +32,9 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
-source-wordcount: '750'
+source-wordcount: '752'
 ht-degree: 23%
 ---
 # 更新数据{#updating-data}
@@ -47,7 +47,7 @@ ht-degree: 23%
 
 ## 设置自动更新 {#setting-up-an-automatic-update}
 
-可以通过工作流配置自动更新。 有关更多信息，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=zh-Hans){target="_blank"}。
+可以通过工作流配置自动更新。 有关更多信息，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html){target="_blank"}。
 
 ## 执行批量更新 {#performing-a-mass-update}
 
@@ -93,7 +93,7 @@ ht-degree: 23%
 
 ### 合并数据 {#merge-data}
 
-选择&#x200B;**[!UICONTROL Merge selected lines...]**&#x200B;以启动两个收件人配置文件的合并。 在选择选项之前，必须选择要合并的配置文件。 可使用助手配置和启动合并。
+Select **[!UICONTROL Merge selected lines...]**&#x200B;启动两个收件人配置文件的合并。 在选择选项之前，必须选择要合并的配置文件。 可使用助手配置和启动合并。
 
 该助理显示要检索的用于在一个或其它源配置文件中完成的每个字段的值。 如果要合并的用户档案中的一个或多个字段具有不同的值，则它们将显示在&#x200B;**[!UICONTROL List of conflicts]**&#x200B;部分中。 您可使用列表下方的单选按钮来选择默认的用户档案，如以下示例所示：
 
@@ -118,7 +118,7 @@ ht-degree: 23%
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   有关如何配置导出助理的详细信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8文档）。
+   有关如何配置导出助理的详细信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）。
 
 ## 订阅服务 {#subscribing-to-a-service}
 
@@ -129,7 +129,7 @@ ht-degree: 23%
 
    ![](assets/s_ncs_user_selection_subscribe_service.png)
 
-1. 选择所需的服务并单击&#x200B;**[!UICONTROL Next]**：
+1. Select所需的服务，然后单击&#x200B;**[!UICONTROL Next]**：
 
    ![](assets/s_ncs_user_selection_subscribe_service_2.png)
 

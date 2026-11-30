@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 2%
@@ -66,7 +66,7 @@ ht-degree: 2%
 * **MID/RT** — 托管在Adobe Cloud上的消息执行服务器（MID用于批处理活动，RT用于实时单一消息）
 * **年度升级计划** — 此计划提供了改进的安全性、改进的支持、增强的维护和稳定性。 它还可以使未来的升级更轻松，并允许访问Campaign中的新功能。  [了解详情](../../rn/using/rn-overview.md#yearly-upgrade)。
 * **AWS** - Amazon Web Services (Amazon Public Cloud)
-* **SFTP** — 安全文件传输协议。 [了解详情](../../platform/using/sftp-server-usage.md)。
+* **SFTP** — 安全文件传输协议。 [了解详情](../../platform/using/import-and-export-data.md)。
 
 
 >[!NOTE]
@@ -111,7 +111,7 @@ ht-degree: 2%
 
 要开始此工作，需要此迁移的帐户将收到来自Adobe的电子邮件通信，其中提供了时间表和文档访问权限。 这将通知您计划迁移您的帐户。
 
-可以通过[打开新的客户关怀支持票证](https://experienceleague.adobe.com/zh-hans?support-solution=Campaign#support)来启动迁移。 使用主题行“迁移到AWS”。
+可以通过[打开新的客户关怀支持票证](https://experienceleague.adobe.com/?support-solution=Campaign#support)来启动迁移。 使用主题行“迁移到AWS”。
 
 ### 此迁移是否为强制性的？
 

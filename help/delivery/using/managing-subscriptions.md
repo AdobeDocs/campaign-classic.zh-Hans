@@ -38,10 +38,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
-source-wordcount: '1200'
-ht-degree: 1%
+source-wordcount: '1202'
+ht-degree: 0%
 ---
 # 管理订阅{#managing-subscriptions}
 
@@ -66,7 +66,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"}中详细描述了使用双重选择加入创建订阅表单的示例（Campaign v8文档）。
+>[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"}中详细描述了使用双重选择加入创建订阅表单的示例（Campaign v8文档）。
 
 ## 创建信息服务 {#creating-an-information-service}
 
@@ -104,7 +104,7 @@ ht-degree: 1%
 
 ## 添加和删除订阅者 {#adding-and-deleting-subscribers}
 
-在信息服务的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Add]**&#x200B;以添加订阅者。 您还可以右键单击订阅者列表并选择&#x200B;**[!UICONTROL Add]**。 选择要订阅的配置文件存储所在的文件夹，然后选择要订阅的配置文件并单击&#x200B;**[!UICONTROL OK]**&#x200B;进行验证。
+在信息服务的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Add]**&#x200B;以添加订阅者。 您还可以右键单击订阅者列表并选择&#x200B;**[!UICONTROL Add]**。 Select存储要订阅的配置文件的文件夹，然后选择要订阅的配置文件并单击&#x200B;**[!UICONTROL OK]**&#x200B;进行验证。
 
 要删除订阅者，请选择他们并单击&#x200B;**[!UICONTROL Delete]**。 您还可以右键单击订阅者列表并选择&#x200B;**[!UICONTROL Delete]**。
 
@@ -128,7 +128,7 @@ ht-degree: 1%
 
 ![](assets/s_ncs_user_wizard_target_is_a_service02.png)
 
-选择目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
+Select目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
 
 ![](assets/s_ncs_user_wizard_target_is_a_service03.png)
 
@@ -153,20 +153,20 @@ ht-degree: 1%
 
 * 手动添加服务：为此，从其配置文件的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Add]**&#x200B;并选择相关的信息服务。
 
-* 自动为一组收件人订阅此服务。 收件人列表可以来自筛选操作、组、文件夹、导入或使用鼠标直接选择。 要订阅这些收件人，请选择用户档案并右键单击。 选择&#x200B;**[!UICONTROL Actions > Subscribe selection to a service...]**，选择相关的服务，然后启动操作。
+* 自动为一组收件人订阅此服务。 收件人列表可以来自筛选操作、组、文件夹、导入或使用鼠标直接选择。 要订阅这些收件人，请选择用户档案并右键单击。 Select **[!UICONTROL Actions > Subscribe selection to a service...]**，选择相关的服务，然后启动该操作。
 * 导入收件人并自动为其订阅信息服务。 为此，请在导入助理的最后一步中选择相关的服务。
 
-  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8文档）。
+  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）。
 
 * 使用Web窗体，以便收件人可以订阅服务。
 
-  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"}（Campaign v8文档）。
+  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"}（Campaign v8文档）。
 
 * 创建定位工作流并使用&#x200B;**[!UICONTROL Subscription service]**&#x200B;框。
 
   ![](assets/s_ncs_user_subscribe_from_wf.png)
 
-  [此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"}详细介绍了工作流及其使用方法（Campaign v8文档）。
+  [此部分](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"}详细介绍了工作流及其使用方法（Campaign v8文档）。
 
 ### 从服务取消订阅收件人 {#unsubscribing-a-recipient-from-a-service}
 
@@ -176,7 +176,7 @@ ht-degree: 1%
 
 默认退订链接通过投放助理中提供的内容编辑器工具栏中的最后一个按钮插入（请参阅[关于个性化](about-personalization.md)）。 当收件人单击此链接时，会将用户档案添加到（选择退出）阻止列表，这意味着任何投放操作都将不再以该收件人为目标。
 
-但是，收件人可以选择取消订阅服务而不取消订阅所有服务。 要允许此操作，您可以使用Web表单(请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"}（Campaign v8文档）)或插入个性化的取消订阅链接。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=zh-Hans){target="_blank"}。
+但是，收件人可以选择取消订阅服务而不取消订阅所有服务。 要允许此操作，您可以使用Web表单(请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"}（Campaign v8文档）)或插入个性化的取消订阅链接。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html){target="_blank"}。
 
 您还可以从收件人用户档案手动取消订阅收件人。 为此，请单击相关收件人的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡，选择相关信息服务，然后单击&#x200B;**[!UICONTROL Delete]**。
 
