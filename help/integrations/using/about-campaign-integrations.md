@@ -3,7 +3,6 @@ product: campaign
 title: 关于 Campaign 集成
 description: 使用其他 Adobe 解决方案，并将其各种功能与 Campaign 相结合
 feature: Overview
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 audience: integrations
 content-type: reference
 level: Intermediate, Experienced
@@ -39,9 +38,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '790'
+source-wordcount: '921'
 ht-degree: 4%
 ---
 # Adobe Campaign集成快速入门 {#about-campaign-integrations}
@@ -83,6 +82,47 @@ Adobe Experience Cloud Identity服务（ID服务）提供了一个通用的永�
 
 下表提供了对可用[!DNL CX Enterprise]集成文档的访问权限。
 
+### v7和v8的常见集成 {#v8-documentation}
+
+这些集成在Campaign v7和v8中是通用的。 这些规则仅在Campaign v8文档中记录。 仅适用于内部部署和混合部署的信息在表中链接的页面中提供。
+
+<table> 
+ <thead> 
+  <tr> 
+   <th> 解决方案和应用程序<br /> </th> 
+   <th> 用例<br /> </th> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
+   <td> 配置此集成以直接在<strong>Adobe Experience Manager</strong>.<br />中创建映射到Adobe Campaign数据库的电子邮件内容或表单 <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">了解有关Adobe Campaign - Adobe Experience Manager集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#aem">内部部署和混合详细信息</a>。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Target</strong><br /> </td> 
+   <td> 配置此集成，以便在打开由Adobe Target创建和发送的电子邮件时插入由<strong>Adobe Campaign</strong>动态计算的图像。<br /> <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-at" target="_blank">了解有关Adobe Campaign - Adobe Target集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#target">内部部署和混合详细信息</a>。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Audience Manager</strong><br /> </td> 
+   <td> 配置此集成，以便在CX Enterprise解决方案和您使用的应用程序之间共享受众。<br /> <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">了解有关Adobe Campaign - Adobe Audience Manager集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#audience-sharing">内部部署和混合详细信息</a>。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Assets</strong><br /> </td> 
+   <td> 配置此集成，将您的CX Enterprise库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">了解有关Adobe Campaign - Assets集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#assets">内部部署和混合详细信息</a>。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>AEM Assets</strong><br /> </td> 
+   <td> 配置此集成，将您的<strong>AEM Assets</strong>库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">了解有关Adobe Campaign - AEM Assets集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#assets">内部部署和混合详细信息</a>。</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Experience Cloud触发器</strong><br /> </td> 
+   <td> 配置<strong>Adobe Experience Cloud Triggers</strong>与Adobe Campaign之间的集成，以根据Adobe Analytics对网站上特定行为的跟踪，向客户发送个性化电子邮件作为回应。<br /> <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">了解有关Adobe Campaign - Experience Cloud Triggers集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#triggers">内部部署和混合详细信息</a>。</p><br /> </td> 
+  </tr> 
+ </tbody> 
+</table>
+
+### V7集成 {#v7-documentation}
+
 <table> 
  <thead> 
   <tr> 
@@ -98,30 +138,6 @@ Adobe Experience Cloud Identity服务（ID服务）提供了一个通用的永�
   <tr> 
    <td> <strong>Adobe Identity Management System (IMS) - Adobe ID</strong><br /> </td> 
    <td> 将Adobe IMS配置为使用与其他Adobe Campaign解决方案相同的Adobe ID连接到CX Enterprise。<br /> 要使用Adobe ID集成所关联的特定功能，必须使用CX Enterprise登录。<br /> <p><a href="../../integrations/using/about-adobe-id.md">了解有关Adobe Campaign实施Adobe ID的更多信息</a>。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
-   <td> 配置此集成以直接在<strong>Adobe Experience Manager</strong>.<br />中创建映射到Adobe Campaign数据库的电子邮件内容或表单 <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">了解有关Adobe Campaign - Adobe Experience Manager集成的更多信息</a>（Campaign v8文档）。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Target</strong><br /> </td> 
-   <td> 配置此集成，以便在打开由Adobe Target创建和发送的电子邮件时插入由<strong>Adobe Campaign</strong>动态计算的图像。<br /> <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/ac-at" target="_blank">了解有关Adobe Campaign - Adobe Target集成的更多信息</a>（Campaign v8文档）。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td><strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> 配置此集成，以便在CX Enterprise解决方案和您使用的应用程序之间共享受众。<br /> <p><a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">了解有关Adobe Campaign - Adobe Audience Manager集成的更多信息</a>。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Assets</strong><br /> </td> 
-   <td> 配置此集成，将您的CX Enterprise库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-experience-cloud-assets">了解有关Adobe Campaign - Assets集成的更多信息</a></p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> 配置此集成，将您的<strong>AEM Assets</strong>库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-aem-assets">了解有关Adobe Campaign - AEM Assets集成的更多信息</a>。</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Experience Cloud触发器</strong><br /> </td> 
-   <td> 配置<strong>Adobe Experience Cloud Triggers</strong>与Adobe Campaign之间的集成，以根据Adobe Analytics对网站上特定行为的跟踪，向客户发送个性化电子邮件作为回应。<br /> <p><a href="about-triggers.md">了解有关Adobe Campaign - Experience Cloud Triggers集成的更多信息</a>。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Analytics连接器</strong><br /> </td> 

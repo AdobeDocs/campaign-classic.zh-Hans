@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2150'
-ht-degree: 0%
+source-wordcount: '2191'
+ht-degree: 1%
 ---
 # Apple邮件应用程序中的邮件隐私保护
 
@@ -95,7 +95,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 * **[!UICONTROL Operating Systems]**&#x200B;报告
 
-  要确定每个操作系统和每个版本的访客比例，请使用此报表。 [了解更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}（Campaign v8文档）。
+  要确定每个操作系统和每个版本的访客比例，请使用此报表。 [阅读更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"}（Campaign v8 文档）。
 
   您可以查看每个操作系统的访客相对于访客总数的细分情况。
 
@@ -107,7 +107,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 * **[!UICONTROL Breakdown of opens]**&#x200B;报告
 
-  要确定每个操作系统的电子邮件打开比例，请使用此报表。 [了解更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}（Campaign v8文档）。
+  要确定每个操作系统的电子邮件打开比例，请使用此报表。 [阅读更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"}（Campaign v8 文档）。
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -172,7 +172,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 >
 >我们强烈建议您在非生产环境中测试和验证此包。
 
-下载[示例包](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)并安装它。 [了解详情](../../platform/using/working-with-data-packages.md#importing-packages)。
+下载[示例包](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)并安装它。 [了解详情](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"}（Campaign v8文档）。
 
 安装资源包后，您可以从实例中包含现成技术工作流的文件夹访问工作流：
 
@@ -360,7 +360,7 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 * 此数据会由Adobe Campaign保留一段有限的时间。 保留期会因实例配置而异。
 
-  检查实例的设置。 [了解更多信息](../../platform/using/privacy-management.md#data-retention)。
+  检查实例的设置。 [了解更多信息](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}。
 
 * 除了Apple最近的更改之外，您还可以使用跟踪数据来增加巨大的价值，从而促进受众的参与。
 * Apple可能会对其本机邮件应用程序及其邮件隐私保护功能进行进一步更改。
@@ -369,11 +369,11 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 #### 如何保留跟踪数据？
 
-要保留跟踪数据，必须将其从Adobe Campaign导出到您的信息系统。 [了解更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8文档）。
+要保留跟踪数据，必须将其从Adobe Campaign导出到您的信息系统。 [阅读更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 文档）。
 
 >[!IMPORTANT]
 >
->以下示例侧重于现成的`nms:Recipient`架构，该架构是默认的配置文件架构。 如果您使用附加到自定义用户档案的其他自定义目标映射，我们建议您将此导出策略扩展到所有自定义日志表。 [了解更多信息](../../configuration/using/target-mapping.md)。
+>以下示例侧重于现成的`nms:Recipient`架构，该架构是默认的配置文件架构。 如果您使用附加到自定义用户档案的其他自定义目标映射，我们建议您将此导出策略扩展到所有自定义日志表。 [阅读更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8 文档）。
 
 ##### 原则
 

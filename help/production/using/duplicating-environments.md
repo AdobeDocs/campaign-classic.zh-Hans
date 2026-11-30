@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 3%
+source-wordcount: '1335'
+ht-degree: 2%
 ---
 # 复制环境{#duplicating-environments}
 
@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >资源包导出中要导出的行数为1000行。 如果选项数或外部帐户数超过1000，则必须执行多次导出。
 > 
->有关更多信息，请参见[此章节](../../platform/using/working-with-data-packages.md#exporting-packages)。
+>有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"}（Campaign v8文档）。
 
 >[!NOTE]
 >

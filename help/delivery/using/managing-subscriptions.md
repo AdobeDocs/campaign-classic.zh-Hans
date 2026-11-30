@@ -38,10 +38,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
-source-wordcount: '1200'
-ht-degree: 1%
+source-wordcount: '1202'
+ht-degree: 0%
 ---
 # 管理订阅{#managing-subscriptions}
 
@@ -104,7 +104,7 @@ ht-degree: 1%
 
 ## 添加和删除订阅者 {#adding-and-deleting-subscribers}
 
-在信息服务的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Add]**&#x200B;以添加订阅者。 您还可以右键单击订阅者列表并选择&#x200B;**[!UICONTROL Add]**。 选择要订阅的配置文件存储所在的文件夹，然后选择要订阅的配置文件并单击&#x200B;**[!UICONTROL OK]**&#x200B;进行验证。
+在信息服务的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Add]**&#x200B;以添加订阅者。 您还可以右键单击订阅者列表并选择&#x200B;**[!UICONTROL Add]**。 Select存储要订阅的配置文件的文件夹，然后选择要订阅的配置文件并单击&#x200B;**[!UICONTROL OK]**&#x200B;进行验证。
 
 要删除订阅者，请选择他们并单击&#x200B;**[!UICONTROL Delete]**。 您还可以右键单击订阅者列表并选择&#x200B;**[!UICONTROL Delete]**。
 
@@ -128,7 +128,7 @@ ht-degree: 1%
 
 ![](assets/s_ncs_user_wizard_target_is_a_service02.png)
 
-选择目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
+Select目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
 
 ![](assets/s_ncs_user_wizard_target_is_a_service03.png)
 
@@ -153,10 +153,10 @@ ht-degree: 1%
 
 * 手动添加服务：为此，从其配置文件的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Add]**&#x200B;并选择相关的信息服务。
 
-* 自动为一组收件人订阅此服务。 收件人列表可以来自筛选操作、组、文件夹、导入或使用鼠标直接选择。 要订阅这些收件人，请选择用户档案并右键单击。 选择&#x200B;**[!UICONTROL Actions > Subscribe selection to a service...]**，选择相关的服务，然后启动操作。
+* 自动为一组收件人订阅此服务。 收件人列表可以来自筛选操作、组、文件夹、导入或使用鼠标直接选择。 要订阅这些收件人，请选择用户档案并右键单击。 Select **[!UICONTROL Actions > Subscribe selection to a service...]**，选择相关的服务，然后启动该操作。
 * 导入收件人并自动为其订阅信息服务。 为此，请在导入助理的最后一步中选择相关的服务。
 
-  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8文档）。
+  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）。
 
 * 使用Web窗体，以便收件人可以订阅服务。
 

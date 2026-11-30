@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 3%
@@ -50,7 +50,7 @@ Adobe Analytics 1.4 API的[生命周期即将结束](https://developer.adobe.com
 1. [将您的Campaign环境](../../production/using/build-upgrade.md)升级到包含Adobe Analytics 2.0更改的版本。 您可以确认从[!UICONTROL Help > About...]运行哪个内部版本（请参阅[如何检查您的Campaign版本](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)）。
 1. 查看上面哪些用例适用于您的实例，因为下一步取决于它。
 1. 如果您使用再营销流程，则[!UICONTROL webAnalyticsFindConverted]工作流需要一个专用的SFTP渠道来与Adobe Analytics 2.0交换数据。 如下所示进行设置；否则，请跳至下一步。
-   1. 使用基于密钥的身份验证为实例设置SFTP服务器，遵循您应应用于任何其他外部SFTP集成的相同[SFTP服务器最佳实践](../../platform/using/sftp-server-usage.md)。 Adobe提供了一个[示例SFTP安装脚本](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}来帮助您入门。
+   1. 使用基于密钥的身份验证为实例设置SFTP服务器，遵循您应应用于任何其他外部SFTP集成的相同[SFTP服务器最佳实践](../../platform/using/import-and-export-data.md)。 Adobe提供了一个[示例SFTP安装脚本](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}来帮助您入门。
    1. 通过运行随新内部版本一起提供的脚本在Adobe Analytics中注册该服务器的连接详细信息：
 
       ```
