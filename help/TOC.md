@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 文档 {#using}
@@ -151,7 +151,7 @@ ht-degree: 96%
     + {hide-from-toc}[迁移 Microsoft Windows 平台](migration/using/migrating-in-windows-for-adobe-campaign-7.md)
     + {hide-from-toc}[迁移 Linux 平台](migration/using/migrating-in-linux-for-adobe-campaign-v7.md)
   + {hide-from-toc}[回滚过程](migration/using/about-rollback.md)
-+ 操作和监视 {#monitoring-campaign-classic}
++ 操作和监测 {#monitoring-campaign-classic}
   + 简介 {#introduction}
     + [前言](production/using/foreword.md)
     + [架构和开放端口](production/using/architecture-and-open-ports.md)
@@ -160,7 +160,7 @@ ht-degree: 96%
     + [配置原则](production/using/configuration-principle.md)
     + [操作原则](production/using/operating-principle.md)
     + [管理](production/using/administration.md)
-    + [Syslogd端口和安全区域](production/using/syslogd-port-and-security-zones.md)
+    + [Syslogd 端口和安全区域](production/using/syslogd-port-and-security-zones.md)
     + [日志文件](production/using/log-files.md)
     + [监测进程](production/using/monitoring-processes.md)
     + [常用命令](production/using/usual-commands.md)
@@ -170,7 +170,7 @@ ht-degree: 96%
     + [复制环境](production/using/duplicating-environments.md)
     + [数据库清理工作流](production/using/database-cleanup-workflow.md)
   + 更新 Adobe Campaign {#updating-adobe-campaign}
-    + [关于更新营销活动](production/using/introduction.md)
+    + [关于更新 Campaign](production/using/introduction.md)
     + [执行内部版本升级](production/using/build-upgrade.md)
     + [升级流程（内部部署）](production/using/upgrading.md)
     + [切换到 Unicode](production/using/switching-to-unicode.md)
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [配置对报告的访问权限](reporting/using/configuring-access-to-the-report.md)
     + [对报告执行操作](reporting/using/actions-on-reports.md)
   + [设计包含多维数据集的报告](reporting/using/ac-cubes.md)
-+ 与[!DNL Adobe CX Enterprise]集成 {#integrating-with-adobe-experience-cloud}
++ 与 [!DNL Adobe CX Enterprise] 集成 {#integrating-with-adobe-experience-cloud}
   + [Campaign 集成入门](integrations/using/about-campaign-integrations.md)
   + [创建您的 Adobe 技术帐户](integrations/using/oauth-technical-account.md)
   + Adobe Experience Platform Sources 与 Destinations {#aep-sources-destinations}

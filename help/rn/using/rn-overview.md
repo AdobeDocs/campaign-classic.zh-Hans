@@ -36,7 +36,7 @@ topic_v2:
 source-git-commit: e737155048b50f18207ab7d2f3dfd4a4b0d48557
 workflow-type: tm+mt
 source-wordcount: '1202'
-ht-degree: 98%
+ht-degree: 99%
 ---
 # 版本更新 {#rn-overview}
 
@@ -198,4 +198,4 @@ Adobe 团队将引导和指导您的组织完成这一过程。
 * [已弃用和已移除的功能](../../rn/using/deprecated-features.md)
 * [内部版本升级常见问题解答](../../platform/using/faq-build-upgrade.md)
 
-若要获悉新的[!DNL Adobe CX Enterprise]解决方案版本，请订阅[Adobe优先产品更新](https://www.adobe.com/cn/subscription/priority-product-update.html)。
+要获悉新的 [!DNL Adobe CX Enterprise] 解决方案版本，请订阅 [Adobe 优先产品更新](https://www.adobe.com/cn/subscription/priority-product-update.html)。
