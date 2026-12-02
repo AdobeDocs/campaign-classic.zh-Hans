@@ -36,9 +36,9 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: 8d0251fca564105652db7015893d93c5429e0c43
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1643'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # 最新版本 {#latest-release}
 
@@ -46,11 +46,11 @@ ht-degree: 98%
 
 ## 版本 7.4.5 {#release-7-4-5}
 
-### 版本9421 {#build-9421}
+### 内部版本 9421 {#build-9421}
 
 [!BADGE 正式发布版]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=zh-Hans#rn-statuses" tooltip="正式发布版"}
 
-_2026年11月18日_
+_2026 年 11 月 18 日_
 
 #### 安全性改进 {#security-7-4-5-9421}
 
@@ -75,11 +75,11 @@ _2026 年 10 月 15 日_
 
 ## 版本 7.4.4 {#release-7-4-4}
 
-### 版本9404 {#build-9404}
+### 内部版本 9404 {#build-9404}
 
 [!BADGE 正式发布版]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=zh-Hans#rn-statuses" tooltip="正式发布版"}
 
-_2026年11月18日_
+_2026 年 11 月 18 日_
 
 #### 安全性改进 {#security-7-4-4-9404}
 
@@ -224,7 +224,7 @@ _2026 年 3 月 31 日_
 
 >[!NOTE]
 >
-> 以下列出的修复已在后续的 7.4.3 内部版本中逐步推出。 导航到&#x200B;**[!UICONTROL Help > About...]**&#x200B;[&#x200B;菜单](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)以检查您是否拥有最新的 9394@28aaec9 内部版本。 有关更多信息，请与 Adobe 代表联系。
+> 以下列出的修复已在后续的 7.4.3 内部版本中逐步推出。 导航到&#x200B;**[!UICONTROL Help > About...]**[&#x200B;菜单](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)以检查您是否拥有最新的 9394@28aaec9 内部版本。 有关更多信息，请与 Adobe 代表联系。
 
 * 修复了条形码组件允许使用无限制高度参数的问题，该问题可能导致安全漏洞。 (NEO-89984)
 * 修复了通过工作流创建的列表中的枚举字段缺少临时名称属性，导致界面中显示不正确或空白枚举标签的问题。 (NEO-91158)
