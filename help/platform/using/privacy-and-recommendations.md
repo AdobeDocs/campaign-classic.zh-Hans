@@ -49,9 +49,9 @@ ht-degree: 32%
 
 >[!NOTE]
 >
->作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解有关隐私管理的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security){target=_blank}。
+>作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解有关隐私管理的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security){target=_blank}。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security){target="_blank"}
 
 ## 一般建议 {#general-recommendations}
 
@@ -67,10 +67,10 @@ Adobe Campaign 是一款用于收集和处理超大量数据（包括个人信�
 
 以下隐私主题是Campaign v7和v8的常见主题。 Campaign v8文档记录了这些术语：
 
-* [隐私管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：法规（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA和CPA）、访问权和被遗忘权、同意管理、数据保留和权限管理。
-* [个人数据和角色](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}：数据控制者、数据处理者和数据主体角色。
-* [选择退出个人信息销售(CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：存储和跟踪选择退出个人数据销售。
-* [跟踪功能](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}： Cookie、邮件跟踪和Web跟踪。
+* [隐私管理](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：法规（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA和CPA）、访问权和被遗忘权、同意管理、数据保留和权限管理。
+* [个人数据和角色](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}：数据控制者、数据处理者和数据主体角色。
+* [选择退出个人信息销售(CCPA)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：存储和跟踪选择退出个人数据销售。
+* [跟踪功能](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}： Cookie、邮件跟踪和Web跟踪。
 
 ## Campaign v7中的隐私 {#v7-documentation}
 
