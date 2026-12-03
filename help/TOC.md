@@ -8,10 +8,10 @@ user-guide-description: Adobe Campaign Classic v7 产品文档。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
-ht-degree: 96%
+source-wordcount: '1129'
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 文档 {#using}
@@ -41,6 +41,7 @@ ht-degree: 96%
     + [关于轮廓](platform/using/about-profiles.md)
     + [更新数据](platform/using/updating-data.md)
   + [导入和导出数据](platform/using/import-and-export-data.md)
+  + [报告快速入门](reporting/using/about-reporting.md)
   + 权限 {#permissions}
     + [权限快速入门](platform/using/access-management.md)
     + 本机身份验证（旧版） {#native}
@@ -151,7 +152,7 @@ ht-degree: 96%
     + {hide-from-toc}[迁移 Microsoft Windows 平台](migration/using/migrating-in-windows-for-adobe-campaign-7.md)
     + {hide-from-toc}[迁移 Linux 平台](migration/using/migrating-in-linux-for-adobe-campaign-v7.md)
   + {hide-from-toc}[回滚过程](migration/using/about-rollback.md)
-+ 操作和监视 {#monitoring-campaign-classic}
++ 操作和监测 {#monitoring-campaign-classic}
   + 简介 {#introduction}
     + [前言](production/using/foreword.md)
     + [架构和开放端口](production/using/architecture-and-open-ports.md)
@@ -160,7 +161,7 @@ ht-degree: 96%
     + [配置原则](production/using/configuration-principle.md)
     + [操作原则](production/using/operating-principle.md)
     + [管理](production/using/administration.md)
-    + [Syslogd端口和安全区域](production/using/syslogd-port-and-security-zones.md)
+    + [Syslogd 端口和安全区域](production/using/syslogd-port-and-security-zones.md)
     + [日志文件](production/using/log-files.md)
     + [监测进程](production/using/monitoring-processes.md)
     + [常用命令](production/using/usual-commands.md)
@@ -170,7 +171,7 @@ ht-degree: 96%
     + [复制环境](production/using/duplicating-environments.md)
     + [数据库清理工作流](production/using/database-cleanup-workflow.md)
   + 更新 Adobe Campaign {#updating-adobe-campaign}
-    + [关于更新营销活动](production/using/introduction.md)
+    + [关于更新 Campaign](production/using/introduction.md)
     + [执行内部版本升级](production/using/build-upgrade.md)
     + [升级流程（内部部署）](production/using/upgrading.md)
     + [切换到 Unicode](production/using/switching-to-unicode.md)
@@ -345,31 +346,7 @@ ht-degree: 96%
     + [修改标准引擎行为](interaction/using/hooks.md)
     + [分布式架构](interaction/using/distributed-architectures.md)
     + [数据缓冲区配置](installation/using/interaction-data-buffer.md)
-+ 设计和共享报告 {#reporting}
-  + 报告快速入门 {#reporting-in-adobe-campaign}
-    + [报告最佳实践](reporting/using/best-practices.md)
-  + 访问内置报告 {#accessing-built-in-reports}
-    + [关于内置报告](reporting/using/about-campaign-built-in-reports.md)
-  + 分析人群 {#analyzing-populations}
-    + [什么是描述性分析](reporting/using/about-descriptive-analysis.md)
-    + [创建第一个描述性分析报告](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [管理和配置分析报告](reporting/using/processing-a-report.md)
-    + [分析报告用例](reporting/using/use-cases.md)
-  + 创建新报告 {#creating-new-reports}
-    + [设计报告的关键步骤](reporting/using/about-reports-creation-in-campaign.md)
-    + [创建新报告](reporting/using/creating-a-new-report.md)
-    + [收集数据进行分析](reporting/using/collecting-data-to-analyze.md)
-    + [使用上下文](reporting/using/using-the-context.md)
-    + [创建表](reporting/using/creating-a-table.md)
-    + [创建图表](reporting/using/creating-a-chart.md)
-    + [元素布局](reporting/using/element-layout.md)
-    + [定义条件内容](reporting/using/defining-a-conditional-content.md)
-    + [高级功能](reporting/using/advanced-functionalities.md)
-    + [报告的属性](reporting/using/properties-of-the-report.md)
-    + [配置对报告的访问权限](reporting/using/configuring-access-to-the-report.md)
-    + [对报告执行操作](reporting/using/actions-on-reports.md)
-  + [设计包含多维数据集的报告](reporting/using/ac-cubes.md)
-+ 与[!DNL Adobe CX Enterprise]集成 {#integrating-with-adobe-experience-cloud}
++ 与 [!DNL Adobe CX Enterprise] 集成 {#integrating-with-adobe-experience-cloud}
   + [Campaign 集成入门](integrations/using/about-campaign-integrations.md)
   + [创建您的 Adobe 技术帐户](integrations/using/oauth-technical-account.md)
   + Adobe Experience Platform Sources 与 Destinations {#aep-sources-destinations}

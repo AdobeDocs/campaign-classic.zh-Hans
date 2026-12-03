@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1468'
-ht-degree: 9%
+source-wordcount: '1480'
+ht-degree: 8%
 ---
 # 安装Campaign Classic内置软件包{#installing-campaign-standard-packages}
 
@@ -168,7 +168,7 @@ ht-degree: 9%
   </tr> 
   <tr> 
    <td> Marketing Analytics<br /> </td> 
-   <td> 用于分析和测量数据、计算统计数据、简化和优化报告创建和计算。 此外，您还可以创建报告并构建目标群体。 可选。 <a href="../../reporting/using/ac-cubes.md">了解更多</a><br /> </td> 
+   <td> 用于分析和测量数据、计算统计数据、简化和优化报告创建和计算。 此外，您还可以创建报告并构建目标群体。 可选。 <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes" target="_blank">了解更多</a><br /> </td> 
    <td> 营销<br /> </td> 
   </tr> 
   <tr> 

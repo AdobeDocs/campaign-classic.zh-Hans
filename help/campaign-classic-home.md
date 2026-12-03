@@ -30,14 +30,14 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '934'
-ht-degree: 37%
+source-wordcount: '935'
+ht-degree: 97%
 ---
 # Campaign Classic v7 文档 {#campaign-classic-documentation}
 
-本文档介绍了适用于&#x200B;**内部部署和混合**&#x200B;部署的Campaign Classic v7：安装、配置、升级、操作以及特定于v7的功能。 如果您的实例由Adobe （托管云服务）托管，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/campaign-home){target="_blank"}。 此处不再重复以相同方式使用Campaign v8文档的内容：请参阅[从v7到v8](#from-v7-to-v8)。
+本文档介绍了适用于&#x200B;**内部部署和混合**&#x200B;部署的 Campaign Classic v7：安装、配置、升级、操作以及特定于 v7 的功能。 如果您的实例由 Adobe（Managed Cloud Services）托管，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/campaign-home){target="_blank"}。 此处不再重复以相同方式使用 Campaign v8 文档的内容：请参阅[从 v7 到 v8](#from-v7-to-v8)。
 
 <!--![](platform/using/assets/do-not-localize/banner_acc_doc.jpg) -->
 
@@ -48,9 +48,9 @@ ht-degree: 37%
 >[!BEGINTABS]
 
 
->[!TAB 2026年10月版本已上线！]
+>[!TAB 2026 年 10 月版本已上线！]
 
-Campaign Classic v7.4.5 - 2026年10月版（内部版本9420）修复了Analytics外部帐户、停滞在个性化待定状态的投放、服务器CPU使用、间歇性数据模型更新失败、投放创建中的垃圾邮件检查错误以及定期软退回的隔离。
+Campaign Classic v7.4.5 - 2026 年 10 月版（内部版本 9420）修复了 Analytics 外部帐户、停滞在个性化待定状态的投放、服务器 CPU 使用、间歇性数据模型更新失败、投放创建中的垃圾邮件检查错误以及定期软退回的隔离。
 
 [![image](assets/do-not-localize/learn-more-button.svg)](rn/using/latest-release.md)
 
@@ -99,35 +99,35 @@ Campaign Classic v7.4.5 - 2026年10月版（内部版本9420）修复了Analytic
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>管理员</strong><br/><a href="production/using/architecture-and-open-ports.md">架构原则</a> - <a href="production/using/syslogd-port-and-security-zones.md">配置Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">连接到Campaign</a> - <a href="installation/using/external-accounts.md">连接到外部系统</a> - <a href="platform/using/access-management.md">权限</a> - <a href="platform/using/privacy-management.md">隐私和同意</a> - <a href="production/using/build-upgrade.md">执行内部版本升级</a> - <a href="delivery/using/about-deliverability.md">可投放性</a>
+      <strong>管理员</strong><br/><a href="production/using/architecture-and-open-ports.md">架构原则</a> - <a href="production/using/syslogd-port-and-security-zones.md">配置 Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">连接到 Campaign</a> - <a href="installation/using/external-accounts.md">连接到外部系统</a> - <a href="platform/using/access-management.md">权限</a> - <a href="platform/using/privacy-and-recommendations.md">隐私和同意</a> - <a href="production/using/build-upgrade.md">执行内部版本升级</a> - <a href="delivery/using/about-deliverability.md">可投放性</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
       <br/>
-      <strong>营销人员</strong><br/><a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">用户界面</a> （Campaign v8文档） - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank">导入和导出数据</a> （Campaign v8文档） - <a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">创建列表</a> （Campaign v8文档） - <a href="delivery/using/about-services-and-subscriptions.md">服务和订阅</a> - <a href="delivery/using/communication-channels.md">通信渠道</a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/send/create-message" target="_blank">发送校样</a> （Campaign v8文档） - <a href="delivery/using/get-started-a-b-testing.md">A/B测试</a> - <a href="message-center/using/about-transactional-messaging.md">事务性消息传递</a> - <a href="interaction/using/interaction-and-offer-management.md">交互和优惠管理</a> - <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">使用工作流实现自动化</a>（Campaign v8文档） - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=zh-Hans" target="_blank">营销活动</a> - <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">消息跟踪</a>（Campaign v8文档） - <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">报表</a>（Campaign v8文档）
+      <strong>营销人员</strong><br/><a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">用户界面</a>（Campaign v8 文档）- <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import" target="_blank">数据导入与导出</a>（Campaign v8 文档）- <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">创建列表</a>（Campaign v8 文档）- <a href="delivery/using/about-services-and-subscriptions.md">服务与订阅</a> - <a href="delivery/using/communication-channels.md">通信渠道</a> - <a href="delivery/using/about-personalization.md">个性化</a> - <a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/send/create-message" target="_blank">发送校样</a>（Campaign v8 文档）- <a href="delivery/using/get-started-a-b-testing.md">A/B 测试</a> - <a href="message-center/using/about-transactional-messaging.md">事务性消息</a> - <a href="interaction/using/interaction-and-offer-management.md">互动与产品建议管理</a> - <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">通过工作流实现自动化</a>（Campaign v8 文档）- <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=zh-hans" target="_blank">营销活动</a> - <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">消息跟踪</a>（Campaign v8 文档）- <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">报告</a>（Campaign v8 文档）
     </td>
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
       <br/>
-      <strong>开发人员</strong><br/><a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/developer/datamodel" target="_blank">数据模型描述</a>（Campaign v8文档） - <a href="configuration/using/about-schema-reference.md">架构结构</a> - <a href="configuration/using/editing-forms.md">输入表单</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/zh-hans/tools/campaign-api" target="_blank">JSAPI参考文档</a> - <a href="configuration/using/about-custom-recipient-table.md">自定义收件人表</a>
+      <strong>开发人员</strong><br/><a href="https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/developer/datamodel" target="_blank">数据模型说明</a>（Campaign v8 文档）- <a href="configuration/using/about-schema-reference.md">架构结构</a> - <a href="configuration/using/editing-forms.md">输入表单</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/zh-hans/tools/campaign-api" target="_blank">JSAPI 参考文档</a> - <a href="configuration/using/about-custom-recipient-table.md">自定义收件人表格</a>
     </td>
   </tr>
 </table>
 
-## 从v7到v8 {#from-v7-to-v8}
+## 从 v7 到 v8 {#from-v7-to-v8}
 
-Campaign v8文档中记录的内容已从v7文档中删除。 使用此表查找它。
+Campaign v8 文档中记录的内容已从 v7 文档中移除。 使用此表格查找它。
 
-| 如果您正在查找…… | 转到Campaign v8文档 |
+| 如果您正在查找… | 转到 Campaign v8 文档 |
 | --- | --- |
-| 用户界面 | [发现用户界面](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
-| 用户档案、列表、导入和导出 | [导入用户档案和数据](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
+| 用户界面 | [探索用户界面](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
+| 轮廓、列表、导入和导出 | [导入轮廓和数据](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
 | 工作流 | [关于工作流](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
-| 营销活动 | [开始使用营销活动](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
+| 营销活动 | [营销活动快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
 | 创建和发送投放 | [创建消息](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
-| 内置报告 | [开始使用报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
-| 权限 | [开始使用权限](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
-| 输入表单 | [开始使用输入表单](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
+| 内置报告 | [报告快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
+| 权限 | [权限快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
+| 输入表单 | [输入表单快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
 
 ## 其他资源
 
