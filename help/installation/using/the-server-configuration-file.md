@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '8113'
+source-wordcount: '8130'
 ht-degree: 8%
 ---
 # 服务器配置文件{#the-server-configuration-file}
@@ -431,7 +431,7 @@ Adobe Campaign的整体配置在&#x200B;**serverConf.xml**&#x200B;文件中定�
   </tr> 
   <tr> 
    <td> maxCnx<br /> </td> 
-   <td> 拒绝新连接之前允许的连接的最大数目。 查看此<a href="https://helpx.adobe.com/cn/campaign/kb/how-to-increase-the-maximum-number-of-database-connections-from-.html">技术说明</a>.<br /> </td> 
+   <td> 拒绝新连接之前允许的连接的最大数目。 查看此<a href="https://helpx.adobe.com/campaign/kb/how-to-increase-the-maximum-number-of-database-connections-from-.html">技术说明</a>.<br /> </td> 
    <td> 短<br /> </td> 
   </tr> 
   <tr> 
@@ -561,7 +561,7 @@ Adobe Campaign的整体配置在&#x200B;**serverConf.xml**&#x200B;文件中定�
 
 >[!NOTE]
 >
->**nameSevers**&#x200B;上的注释：默认情况下，使用网络
+>**nameSevers**上的注释：默认情况下，使用网络
 >在Windows中声明的第一个网络接口的参数
 >未在UNIX中定义。 定义域名服务器(DNS)
 >由MTA用来获取为声明的邮件交换器
@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 以下是&#x200B;**javaScript**&#x200B;节点的不同参数。 这是JavaScript解释器的配置。
 
-有关详细信息，请参阅[报告文档](../../reporting/using/actions-on-reports.md#memory-allocation)。
+有关详细信息，请参阅[报告文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}。
 
 <table> 
  <thead> 
@@ -1646,9 +1646,9 @@ dnsSuffix=&quot;business.com&quot; urlRegEx=&quot;https://.&#42;&quot;
    <td> statServerAddress<br /> </td> 
    <td> 投放统计服务器的地址，以 
     &lt;dns或ip&gt; 
-      <code>&lbrack;</code>: 
+      <code>[</code>: 
      &lt;端口&gt; 
-       <code>&rbrack;</code>. 请参阅 
+       <code>]</code>. 请参阅 
       统计服务器</a>的<a href="../../installation/using/email-deliverability.md#coordinates-of-the-statistics-server" target="_blank">坐标。 
       <br /> 
      </td> 
