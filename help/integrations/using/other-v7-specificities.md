@@ -77,7 +77,7 @@ ht-degree: 1%
 
 ## 资产 {#assets}
 
-有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}。
+有关如何使用此功能的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}。
 
 以下是内部部署和混合部署的特性：
 
@@ -87,7 +87,7 @@ ht-degree: 1%
 
 1. 创建新电子邮件或新登陆页面。
 
-   如果使用Adobe Experience Manager资源库中的资源，请使用在[配置集成](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}时创建的投放模板（Campaign v8文档）。
+   如果使用Adobe Experience Manager资源库中的资源，请使用在[配置集成](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}时创建的投放模板（Campaign v8文档）。
 
    如果您没有此特定模板，请确保在投放&#x200B;**Properties**&#x200B;中将&#x200B;**[!UICONTROL Content editing mode]** （**[!UICONTROL Advanced]**&#x200B;选项卡）设置为&#x200B;**DCE**，并且提供了要用于访问AEM Assets资源库的AEM外部帐户。
 
@@ -107,7 +107,7 @@ ht-degree: 1%
 
 1. 在打开的选择窗口中，选择一个图像，然后进行确认。
 
-   可用的图像来自您的Adobe Experience Cloud库或AEM Assets库，具体取决于您的Adobe Campaign实例的配置方式。 请参阅[配置对Assets的访问权限](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}（Campaign v8文档）一节。
+   可用的图像来自您的Adobe Experience Cloud库或AEM Assets库，具体取决于您的Adobe Campaign实例的配置方式。 请参阅[配置对Assets的访问权限](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}（Campaign v8文档）一节。
 
    ![](assets/dam_shared_image_selection.png)
 

@@ -44,23 +44,23 @@ ht-degree: 5%
 >
 >作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 此页面列出了这些页面，并说明了特定于内部部署和混合部署的信息。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
 
 ## 在Campaign v8文档中导入和导出 {#v8-documentation}
 
-* [导入和导出数据](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}（Campaign v8文档）：所有导入和导出页面的概述。
-* [使用导入和导出助理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）：分步配置导入或导出，映射字段，协调数据并处理错误。
-* [导入示例](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"}（Campaign v8文档）：用于导入收件人列表、添加新记录、更新、插入和扩充数据的通用示例。
-* [监视作业执行](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"}（Campaign v8文档）：跟踪导入和导出作业，读取其日志和拒绝内容，并了解其状态。
-* [压缩并加密文件](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}（Campaign v8文档）：压缩并加密您导出的文件，解压缩并解密您导入的文件。
-* [SFTP服务器最佳实践](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}（Campaign v8文档）：安全使用SFTP服务器并解决连接问题。
-* [导入和导出最佳实践](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"}（Campaign v8文档）：保持数据一致并避免常见错误。
+* [导入和导出数据](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}（Campaign v8文档）：所有导入和导出页面的概述。
+* [使用导入和导出助理](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）：分步配置导入或导出，映射字段，协调数据并处理错误。
+* [导入示例](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"}（Campaign v8文档）：用于导入收件人列表、添加新记录、更新、插入和扩充数据的通用示例。
+* [监视作业执行](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"}（Campaign v8文档）：跟踪导入和导出作业，读取其日志和拒绝内容，并了解其状态。
+* [压缩并加密文件](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}（Campaign v8文档）：压缩并加密您导出的文件，解压缩并解密您导入的文件。
+* [SFTP服务器最佳实践](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}（Campaign v8文档）：安全使用SFTP服务器并解决连接问题。
+* [导入和导出最佳实践](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"}（Campaign v8文档）：保持数据一致并避免常见错误。
 
 ## 特定于内部部署和混合部署 {#on-premise-hybrid}
 
 ### 安装压缩和加密实用程序 {#install-utilities}
 
-如果内部部署了Adobe Campaign，请在应用程序服务器上安装要使用的实用程序（例如GPG或GZIP）以及必需的密钥（加密密钥）。 然后按照[压缩并加密文件](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}（Campaign v8文档）中所述的步骤操作。
+如果内部部署了Adobe Campaign，请在应用程序服务器上安装要使用的实用程序（例如GPG或GZIP）以及必需的密钥（加密密钥）。 然后按照[压缩并加密文件](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"}（Campaign v8文档）中所述的步骤操作。
 
 ### 配置预处理命令 {#preprocessing-commands}
 
@@ -74,7 +74,7 @@ ht-degree: 5%
 
 ### 解决“无法解析主机名”错误 {#resolve-host-name}
 
-当文件传输失败并出现“无法解析主机名”错误时，[SFTP服务器最佳实践](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}（Campaign v8文档）中介绍了会话日志和检查。 此外，如果您可以访问Adobe Campaign服务器，请检查以下各项：
+当文件传输失败并出现“无法解析主机名”错误时，[SFTP服务器最佳实践](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"}（Campaign v8文档）中介绍了会话日志和检查。 此外，如果您可以访问Adobe Campaign服务器，请检查以下各项：
 
 1. 检查服务器名称是否已添加到本地DNS服务器。
 1. 如果是，请在Adobe Campaign服务器上运行以下命令以获取IP地址：

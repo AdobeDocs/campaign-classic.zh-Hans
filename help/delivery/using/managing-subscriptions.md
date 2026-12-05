@@ -156,7 +156,7 @@ Select目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
 * 自动为一组收件人订阅此服务。 收件人列表可以来自筛选操作、组、文件夹、导入或使用鼠标直接选择。 要订阅这些收件人，请选择用户档案并右键单击。 Select **[!UICONTROL Actions > Subscribe selection to a service...]**，选择相关的服务，然后启动该操作。
 * 导入收件人并自动为其订阅信息服务。 为此，请在导入助理的最后一步中选择相关的服务。
 
-  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）。
+  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）。
 
 * 使用Web窗体，以便收件人可以订阅服务。
 

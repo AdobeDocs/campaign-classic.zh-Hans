@@ -45,9 +45,9 @@ Adobe Campaign允许您使用内置的报告、描述性分析、自定义报告
 
 * [开始使用报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"}：报告工具和内置报告。
 * [内置报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}：如何访问这些报告，以及[全局报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"}和[投放报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}。
-* [报告最佳实践](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}：分析您的需求并优化报告设计。
-* [分析群体](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}：使用助理创建描述性分析报告，管理这些报告和使用案例。
-* [创建新报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}：创建自定义报告的关键步骤，然后[创建新报告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}，收集数据、表格、图表、布局、条件内容、高级功能、属性、访问和操作。
+* [报告最佳实践](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}：分析您的需求并优化报告设计。
+* [分析群体](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}：使用助理创建描述性分析报告，管理这些报告和使用案例。
+* [创建新报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}：创建自定义报告的关键步骤，然后[创建新报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}，收集数据、表格、图表、布局、条件内容、高级功能、属性、访问和操作。
 * [多维数据集入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}：创建多维数据集和指示器，并使用透视表浏览数据。
 
 ## Campaign v7中的报告详情 {#v7-specificities}

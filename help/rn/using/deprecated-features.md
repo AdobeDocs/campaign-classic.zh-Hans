@@ -135,7 +135,7 @@ Adobe 不断评估产品功能，以确定应用更现代的功能替换的旧�
   </td>
   </tr>
    <td>报告<br></td>
-   <td><p>在 Adobe Flash Player 生命周期结束后，量规报告和图表渲染引擎不再可用。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">了解详情</a></p>
+   <td><p>在 Adobe Flash Player 生命周期结束后，量规报告和图表渲染引擎不再可用。 <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">了解详情</a></p>
   </tr>
   <tr>  
    <td>传真渠道<br></td>

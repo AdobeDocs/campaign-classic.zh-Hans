@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 以下是&#x200B;**javaScript**&#x200B;节点的不同参数。 这是JavaScript解释器的配置。
 
-有关详细信息，请参阅[报告文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}。
+有关详细信息，请参阅[报告文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}。
 
 <table> 
  <thead> 
