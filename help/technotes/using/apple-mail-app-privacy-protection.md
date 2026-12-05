@@ -369,11 +369,11 @@ Apple的新功能是未来行业在电子邮件隐私保护方面的发展方向
 
 #### 如何保留跟踪数据？
 
-要保留跟踪数据，必须将其从Adobe Campaign导出到您的信息系统。 [阅读更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 文档）。
+要保留跟踪数据，必须将其从Adobe Campaign导出到您的信息系统。 [阅读更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 文档）。
 
 >[!IMPORTANT]
 >
->以下示例侧重于现成的`nms:Recipient`架构，该架构是默认的配置文件架构。 如果您使用附加到自定义用户档案的其他自定义目标映射，我们建议您将此导出策略扩展到所有自定义日志表。 [阅读更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8 文档）。
+>以下示例侧重于现成的`nms:Recipient`架构，该架构是默认的配置文件架构。 如果您使用附加到自定义用户档案的其他自定义目标映射，我们建议您将此导出策略扩展到所有自定义日志表。 [阅读更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8 文档）。
 
 ##### 原则
 

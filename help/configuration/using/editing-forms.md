@@ -43,9 +43,9 @@ ht-degree: 4%
 >
 >作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解如何创建、修改和验证输入表单，请参阅Campaign v8文档。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Campaign v8文档中的输入表单 {#v8-documentation}
 
-* [编辑表单](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}（Campaign v8文档）：表单类型、图像、创建简单表单或多页表单、修改工厂表单并验证表单。
+* [编辑表单](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}（Campaign v8文档）：表单类型、图像、创建简单表单或多页表单、修改工厂表单并验证表单。
 * [输入表单](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}（Campaign v8文档）：输入表单的结构、格式、容器和控件。

@@ -108,11 +108,11 @@ Adobe Experience Cloud Identity服务（ID服务）提供了一个通用的永�
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> 配置此集成，将您的CX Enterprise库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">了解有关Adobe Campaign - Assets集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#assets">内部部署和混合详细信息</a>。</p><br /> </td> 
+   <td> 配置此集成，将您的CX Enterprise库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">了解有关Adobe Campaign - Assets集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#assets">内部部署和混合详细信息</a>。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> 配置此集成，将您的<strong>AEM Assets</strong>库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">了解有关Adobe Campaign - AEM Assets集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#assets">内部部署和混合详细信息</a>。</p><br /> </td> 
+   <td> 配置此集成，将您的<strong>AEM Assets</strong>库中的资源插入到在Adobe Campaign中创建的电子邮件和登陆页中。<br /> <p><a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">了解有关Adobe Campaign - AEM Assets集成的更多信息</a>。 另请参阅<a href="other-v7-specificities.md#assets">内部部署和混合详细信息</a>。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud触发器</strong><br /> </td> 
