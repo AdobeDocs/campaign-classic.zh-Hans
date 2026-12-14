@@ -127,13 +127,13 @@ Campaign v8 文档中记录的内容已从 v7 文档中移除。 使用此表格
 | 创建和发送投放 | [创建消息](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | 报表、描述性分析和多维数据集 | [报告快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | A/B 测试 | [开始使用A/B测试](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| 种子地址 | [种子地址](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| 种子地址 | [种子地址](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | 服务和订阅 | [管理订阅](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | 内容管理模块 | [关于内容管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | 权限 | [权限快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | 输入表单 | [输入表单快速入门](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
-| 架构和数据模型 | [使用架构](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
-| 隐私和同意 | [隐私管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
+| 架构和数据模型 | [使用架构](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
+| 隐私和同意 | [隐私管理](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
 
 ## 其他资源
 
