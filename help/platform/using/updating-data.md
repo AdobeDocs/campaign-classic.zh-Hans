@@ -32,9 +32,9 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '752'
+source-wordcount: '778'
 ht-degree: 23%
 ---
 # 更新数据{#updating-data}
@@ -47,7 +47,7 @@ ht-degree: 23%
 
 ## 设置自动更新 {#setting-up-an-automatic-update}
 
-可以通过工作流配置自动更新。 有关更多信息，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=zh-Hans){target="_blank"}。
+可以通过工作流配置自动更新。 有关更多信息，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html){target="_blank"}。
 
 ## 执行批量更新 {#performing-a-mass-update}
 
@@ -122,7 +122,7 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;启动两个收件人配�
 
 ## 订阅服务 {#subscribing-to-a-service}
 
-大多数情况下，收件人会通过专用的登陆页面订阅新闻稿，如[此部分](../../delivery/using/managing-subscriptions.md)中所述。 但是，可以手动订阅服务（新闻稿或病毒式服务）的已过滤收件人的用户档案。 操作步骤：
+大多数情况下，收件人会通过专用的登陆页面订阅新闻稿，如[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}中所述。 但是，可以手动订阅服务（新闻稿或病毒式服务）的已过滤收件人的用户档案。 操作步骤：
 
 1. 选择您想要订阅的收件人，然后单击鼠标右键。
 1. 选择 **[!UICONTROL Actions > Subscribe selection to a service]**。
@@ -152,4 +152,4 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;启动两个收件人配�
 
 >[!NOTE]
 >
->如需有关创建和配置信息服务的详细信息，请参阅[此页面](../../delivery/using/managing-subscriptions.md)。
+>如需有关创建和配置信息服务的详细信息，请参阅[此页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}。

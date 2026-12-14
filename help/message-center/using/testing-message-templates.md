@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 测试事务性消息模板
+title: 消息模板
 description: 了解如何管理事务性消息中的种子地址，以便在Adobe Campaign Classic中预览和测试它们
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,20 +26,20 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '298'
-ht-degree: 1%
+source-wordcount: '294'
+ht-degree: 2%
 ---
-# 测试事务性消息模板 {#testing-message-templates}
+# 消息模板{#testing-message-templates}
 
-准备好您的[消息模板](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"}（Campaign v8文档）后，请按照以下步骤预览和测试该模板。
+准备好您的[消息模板](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"}（Campaign v8文档）后，请按照以下步骤预览和测试该模板。
 
 >[!NOTE]
 >
->作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解如何添加种子地址、预览事务型消息以及发送校样，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/real-time/transactional-template#test-message-template){target=_blank}。
+>作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解如何添加种子地址、预览事务型消息以及发送校样，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional-template#test-message-template){target=_blank}。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/real-time/transactional-template#test-message-template){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional-template#test-message-template){target="_blank"}
 
 ## 个性化数据 {#personalization-data}
 
@@ -49,9 +49,9 @@ ht-degree: 1%
 
 ![](assets/messagecenter_create_custo_006.png)
 
-此信息允许您使用个性化标记个性化消息内容(有关更多信息，请参阅[创建消息内容](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/real-time/transactional-template#create-message-content){target="_blank"}（Campaign v8文档）。
+此信息允许您使用个性化标记个性化消息内容(有关更多信息，请参阅[创建消息内容](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional-template#create-message-content){target="_blank"}（Campaign v8文档）。
 
-1. 选择事务型消息模板。
+1. Select事务型消息模板。
 
 1. 在模板中，单击&#x200B;**[!UICONTROL Seed addresses]**&#x200B;选项卡。
 

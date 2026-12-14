@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 关于自定义收件人表
+title: 使用自定义收件人表格
 description: 关于自定义收件人表
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,10 +33,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
-ht-degree: 3%
+source-wordcount: '375'
+ht-degree: 4%
 ---
 
 # 使用自定义收件人表格{#about-custom-recipient-table}
@@ -47,16 +47,16 @@ Adobe Campaign提供了一个内置的收件人表，开箱即用的函数和进
 >
 >作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 此页列出了描述如何使用自定义收件人表的页。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## 在Campaign v8文档中使用自定义收件人表 {#v8-documentation}
 
-* [使用自定义收件人表](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}（Campaign v8文档）：原则、好处、建议和限制。
-* [架构特性](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"}（Campaign v8文档）：自定义收件人表所需的架构。
-* [目标映射](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8文档）：创建链接到自定义表和目标映射的架构。
-* [配置接口](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"}（Campaign v8文档）：配置控制台以使用自定义表。
-* [种子地址](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}（Campaign v8文档）：在自定义表中使用种子地址。
-* [创建过滤器](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"}（Campaign v8文档）：为自定义表创建预定义过滤器。
-* [使用工作流创建用户档案列表](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"}（Campaign v8文档）：使用定位工作流创建列表。
-* [管理工作流](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"}（Campaign v8文档）：您的工作流基于自定义表。
-* [管理报告](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"}（Campaign v8文档）：调整依赖默认收件人表的报告。
+* [使用自定义收件人表](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}（Campaign v8文档）：原则、好处、建议和限制。
+* [架构特性](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"}（Campaign v8文档）：自定义收件人表所需的架构。
+* [目标映射](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"}（Campaign v8文档）：创建链接到自定义表和目标映射的架构。
+* [配置接口](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"}（Campaign v8文档）：配置控制台以使用自定义表。
+* [种子地址](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}（Campaign v8文档）：在自定义表中使用种子地址。
+* [创建过滤器](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"}（Campaign v8文档）：为自定义表创建预定义过滤器。
+* [使用工作流创建用户档案列表](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"}（Campaign v8文档）：使用定位工作流创建列表。
+* [管理工作流](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"}（Campaign v8文档）：您的工作流基于自定义表。
+* [管理报告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"}（Campaign v8文档）：调整依赖默认收件人表的报告。

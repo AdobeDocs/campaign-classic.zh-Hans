@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 编辑表单
+title: 输入表单
 description: 编辑表单
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
-ht-degree: 4%
+ht-degree: 12%
 ---
 
-# 编辑表单{#editing-forms}
+# 输入表单{#editing-forms}
 
 营销人员和操作员使用输入表单来创建、修改和预览记录。 Forms显示信息的可视化表示形式。
 
@@ -43,9 +43,9 @@ ht-degree: 4%
 >
 >作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。 要了解如何创建、修改和验证输入表单，请参阅Campaign v8文档。
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Campaign v8文档中的输入表单 {#v8-documentation}
 
-* [编辑表单](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}（Campaign v8文档）：表单类型、图像、创建简单表单或多页表单、修改工厂表单并验证表单。
+* [编辑表单](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}（Campaign v8文档）：表单类型、图像、创建简单表单或多页表单、修改工厂表单并验证表单。
 * [输入表单](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}（Campaign v8文档）：输入表单的结构、格式、容器和控件。

@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 产品文档。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1129'
+source-wordcount: '1014'
 ht-degree: 99%
 ---
 
@@ -47,8 +47,7 @@ ht-degree: 99%
     + 本机身份验证（旧版） {#native}
       + [创建和管理操作员](platform/using/access-management-operators.md)
       + [创建和管理组](platform/using/access-management-groups.md)
-  + CRM 连接器 {#connectors}
-    + [CRM 连接器入门](platform/using/crm-connectors.md)
+  + [CRM 连接器](platform/using/crm-connectors.md)
 + 安装和配置 {#installing-campaign-classic}
   + 架构原理 {#architecture-and-hosting-models}
     + [一般架构](installation/using/general-architecture.md)
@@ -244,8 +243,7 @@ ht-degree: 99%
     + [数据架构的结构](configuration/using/structure-of-a-data-schema.md)
     + [重新生成架构](configuration/using/regenerating-schemas.md)
     + [架构版本示例](configuration/using/examples-of-schemas-edition.md)
-  + 输入表单 {#input-forms}
-    + [编辑表单](configuration/using/editing-forms.md)
+  + [输入表单](configuration/using/editing-forms.md)
   + API {#api}
     + [关于 Web 服务](configuration/using/about-web-services.md)
     + [Web 服务调用](configuration/using/web-service-calls.md)
@@ -257,8 +255,7 @@ ht-degree: 99%
   + 导航层次结构 {#navigation-hierarchy}
     + [配置探索工具层级](configuration/using/configuration.md)
     + [编辑探索工具层级](configuration/using/edition.md)
-  + 使用自定义收件人表格 {#use-a-custom-recipient-table}
-    + [关于自定义收件人表](configuration/using/about-custom-recipient-table.md)
+  + [使用自定义收件人表格](configuration/using/about-custom-recipient-table.md)
   + 设置 Web 跟踪 {#setting-up-web-tracking}
     + [关于 Web 跟踪](configuration/using/about-web-tracking.md)
     + [Web 跟踪模式](configuration/using/web-tracking-mode.md)
@@ -274,6 +271,7 @@ ht-degree: 99%
   + {hide-from-toc}[投放设置 - 隐藏](delivery/using/delivery-settings.md)
   + [发送电子邮件](delivery/using/about-email-channel.md)
   + 发送短信 {#sending-messages-on-mobiles}
+    + [关于短信消息](delivery/using/about-sms-channel.md)
     + 配置短信渠道 {#sms-set-up}
       + [在独立实例上配置短信](delivery/using/sms-set-up.md)
       + [在中间源基础结构上配置短信](delivery/using/sms-set-up-mid.md)
@@ -284,28 +282,10 @@ ht-degree: 99%
   + 发送推送通知 {#sending-push-notifications}
     + {hide-from-toc}[疑难解答 - 隐藏](delivery/using/push-troubleshooting.md)
   + [发送直邮](delivery/using/about-direct-mail-channel.md)
-  + 个性化投放 {#personalizing-deliveries}
-    + [关于个性化](delivery/using/about-personalization.md)
-  + 使用种子地址 {#using-seed-addresses}
-    + [用例：根据条件选择种子地址](delivery/using/use-case-selecting-seed-addresses-on-criteria.md)
-    + [用例：配置字段替换](delivery/using/use-case-configuring-the-field-substitution.md)
-  + A/B 测试 {#a-b-testing}
-    + [A/B 测试入门](delivery/using/get-started-a-b-testing.md)
-    + [配置 A/B 测试](delivery/using/configuring-a-b-testing.md)
-    + 用例 {#use-case}
-      + [关于此用例](delivery/using/a-b-testing-use-case.md)
-      + [创建定位工作流](delivery/using/a-b-testing-uc-targeting-workflow.md)
-      + [配置人群样本](delivery/using/a-b-testing-uc-population-samples.md)
-      + [创建投放模板](delivery/using/a-b-testing-uc-delivery-templates.md)
-      + [配置投放](delivery/using/a-b-testing-uc-configuring-deliveries.md)
-      + [创建脚本](delivery/using/a-b-testing-uc-script.md)
-      + [定义最终投放](delivery/using/a-b-testing-uc-final-delivery.md)
-      + [启动工作流](delivery/using/a-b-testing-uc-start-workflow.md)
-      + [分析结果](delivery/using/a-b-testing-uc-analyzing.md)
-  + 服务和订阅 {#subscriptions-and-referrals}
-    + [关于服务和订阅](delivery/using/about-services-and-subscriptions.md)
-    + [管理订阅](delivery/using/managing-subscriptions.md)
-    + [病毒式营销和社交媒体营销](delivery/using/viral-and-social-marketing.md)
+  + [个性化投放](delivery/using/about-personalization.md)
+  + [使用种子地址](delivery/using/about-seed-addresses.md)
+  + [A/B 测试](delivery/using/about-a-b-testing.md)
+  + [服务和订阅](delivery/using/about-services-and-subscriptions.md)
   + 监测投放 {#monitoring-deliveries}
     + [监控投放效果](delivery/using/about-delivery-monitoring.md)
     + [跟踪消息](delivery/using/about-message-tracking.md)
@@ -316,29 +296,17 @@ ht-degree: 99%
     + [什么是可投放性](delivery/using/about-deliverability.md)
     + [收件箱渲染](delivery/using/inbox-rendering.md)
     + [故障排除](delivery/using/deliverability-faq.md)
-  + 内容管理模块 {#content-management}
-    + [关于内容管理](delivery/using/about-content-management.md)
-    + [内容管理者资源和原则](delivery/using/content-manager-resources-and-principles.md)
-    + [用例：创建内容管理](delivery/using/use-case-creating-content-management.md)
-    + [数据架构](delivery/using/data-schemas.md)
-    + [输入表单](delivery/using/input-forms.md)
-    + [格式化](delivery/using/formatting.md)
-    + [发布模板](delivery/using/publication-templates.md)
-    + [使用内容模板](delivery/using/using-a-content-template.md)
-    + [丰富内容](delivery/using/enriching-content.md)
-    + [通过工作流实现自动化](delivery/using/automating-via-workflows.md)
+  + [内容管理模块](delivery/using/content-management-module.md)
 + 事务性消息 {#transactional-messaging}
   + [事务性消息传递快速入门](message-center/using/about-transactional-messaging.md)
   + 配置事务性消息传递 {#configure-transactional-messaging}
     + [事务性消息传递架构](message-center/using/transactional-messaging-architecture.md)
     + [配置实例](message-center/using/configuring-instances.md)
     + [其他配置](message-center/using/additional-configurations.md)
-  + 消息模板 {#message-templates}
-    + [测试消息模板](message-center/using/testing-message-templates.md)
+  + [消息模板](message-center/using/testing-message-templates.md)
   + [用例](message-center/using/transactional-email-with-attachments.md)
 + 管理产品建议 {#managing-offers}
-  + 互动快速入门 {#interaction-overview}
-    + [互动和产品建议管理](interaction/using/interaction-and-offer-management.md)
+  + [互动快速入门](interaction/using/interaction-and-offer-management.md)
   + 高级参数 {#advanced-parameters}
     + [使用高级参数](interaction/using/using-advanced-parameters.md)
     + [其他数据](interaction/using/additional-data.md)
@@ -357,8 +325,7 @@ ht-degree: 99%
     + [Adobe Analytics Connector 入门](integrations/using/gs-aa.md)
     + [Adobe Analytics Connector 配置](integrations/using/adobe-analytics-provisioning.md)
   + [其他v7集成特性](integrations/using/other-v7-specificities.md)
-+ 与社交媒体集成 {#integrating-with-social-media}
-  + [关于社交媒体营销](social/using/about-social-marketing.md)
++ [与社交媒体集成](social/using/about-social-marketing.md)
 + 技术说明 {#technotes}
   + [硬件大小调整建议](technotes/using/hardware-sizing.md)
   + [使用增强 MTA 发送](delivery/using/sending-with-enhanced-mta.md)
