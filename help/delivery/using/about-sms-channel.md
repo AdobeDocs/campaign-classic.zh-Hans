@@ -49,22 +49,22 @@ ht-degree: 5%
 
 请参阅Campaign v8文档&#x200B;**以了解创建和发送短信投放**&#x200B;的关键步骤：
 
-* [创建短信投放](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}：了解如何创建短信投放。
-* [定义内容](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}：了解如何定义和个性化短信投放的内容。
-* [Select受众](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}：了解如何设置短信投放的受众。
-* [发送短信校样](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}：了解如何发送短信投放的校样。
-* [发送给受众](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}：了解如何向受众发送短信投放。
+* [创建短信投放](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}：了解如何创建短信投放。
+* [定义内容](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}：了解如何定义和个性化短信投放的内容。
+* [Select受众](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}：了解如何设置短信投放的受众。
+* [发送短信校样](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}：了解如何发送短信投放的校样。
+* [发送给受众](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}：了解如何向受众发送短信投放。
 
 
 >[!TAB 短信渠道配置]
 
 请参阅Campaign v8文档&#x200B;**中的这些页面，了解如何配置短信渠道**：
 
-* [短信投放设置](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}：了解如何设置短信投放。
-* [SMPP外部帐户设置](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}：了解如何配置SMPP外部帐户。
-* [验证SMPP连接](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}：了解如何验证SMPP连接。
-* [中间源基础架构](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}：了解如何在中间源基础架构中配置SMS投放。
-* [SMPP连接器描述](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}：了解投放中SMPP连接器的设置。
+* [短信投放设置](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}：了解如何设置短信投放。
+* [SMPP外部帐户设置](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}：了解如何配置SMPP外部帐户。
+* [验证SMPP连接](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}：了解如何验证SMPP连接。
+* [中间源基础架构](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}：了解如何在中间源基础架构中配置SMS投放。
+* [SMPP连接器描述](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}：了解投放中SMPP连接器的设置。
 
 
 >[!ENDTABS]
