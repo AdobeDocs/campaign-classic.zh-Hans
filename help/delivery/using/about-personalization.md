@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: 个性化入门
+title: 个性化投放
 description: 了解如何在Campaign中个性化消息和使用条件内容
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Personalization
 role: User
 exl-id: 555082a2-1b62-4aa4-b80c-77b1a1ef9491
@@ -36,12 +35,12 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '391'
-ht-degree: 2%
+source-wordcount: '387'
+ht-degree: 1%
 ---
-# 个性化入门{#about-personalization}
+# 个性化投放{#about-personalization}
 
 使用Adobe Campaign，个性化您的投放，以发送与每个收件人的用户档案和兴趣匹配的消息。
 

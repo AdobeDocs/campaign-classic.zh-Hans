@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '3898'
+source-wordcount: '3934'
 ht-degree: 1%
 ---
 # Campaign Classic选项列表{#configuring-campaign-options}
@@ -318,11 +318,11 @@ ht-degree: 1%
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDir</span> <br /> </td> 
-   <td> 在Adobe Campaign客户端控制台中发布资源的位置。 请参阅<a href="../../delivery/using/formatting.md#image-referencing">此部分</a>.<br /> </td> 
+   <td> 在Adobe Campaign客户端控制台中发布资源的位置。 请参阅<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">此部分</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDirPreview</span> <br /> </td> 
-   <td> 在Adobe Campaign客户端控制台中用于预览的资源位置。 请参阅<a href="../../delivery/using/formatting.md#image-referencing">此部分</a>.<br /> </td> 
+   <td> 在Adobe Campaign客户端控制台中用于预览的资源位置。 请参阅<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">此部分</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ ht-degree: 1%
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> 发布的根文件夹。<br /> 有关HTML和文本内容生成的详细信息，请参阅<a href="../../delivery/using/using-a-content-template.md">此部分</a>。<br /> </td> 
+   <td> 发布的根文件夹。<br /> 有关HTML和文本内容生成的详细信息，请参阅<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">此部分</a>。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

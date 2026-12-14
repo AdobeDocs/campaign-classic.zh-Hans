@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1721'
 ht-degree: 2%
@@ -57,7 +57,7 @@ ht-degree: 2%
 >
 >此页面记录了在混合部署和内部部署中用于退回邮件和隔离管理的特定于&#x200B;**Campaign Classic v7的配置**。
 
-## 了解投放失败
+## 了解投放失败 {#understanding-delivery-failures}
 
 有关常见的投放失败概念、错误类型和疑难解答指南，请参阅[Campaign v8了解投放失败文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}。
 
@@ -73,7 +73,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->对于Campaign v8托管云服务用户，退回邮箱配置由Adobe执行和管理。 无需配置。
+>对于Campaign v8 Managed Cloud Services用户，退回邮箱配置由Adobe执行和管理。 无需配置。
 
 ### 退回邮件鉴别管理 {#bounce-mail-qualification-management}
 
@@ -143,7 +143,7 @@ Adobe Campaign过滤此消息以删除变量内容（如ID、日期、电子邮�
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * 您可以选择是否激活某些标识标准和加密密钥以检查域名，如&#x200B;**发件人ID**、**DomainKeys**、**DKIM**&#x200B;和&#x200B;**S/MIME**。
-* **SMTP中继**&#x200B;参数允许您为特定域配置中继服务器的IP地址和端口。 如需详细信息，请参阅[此小节](../../installation/using/configuring-campaign-server.md#smtp-relay)。
+* **SMTP中继**&#x200B;参数允许您为特定域配置中继服务器的IP地址和端口。 如需详细信息，请参阅[此小节](../../installation/using/configuring-campaign-server.md)。
 
 如果您的邮件在发件人地址中显示&#x200B;**[!UICONTROL on behalf of]**，请确保不要使用&#x200B;**发件人ID**&#x200B;签署电子邮件，这是Microsoft中过时的专有电子邮件身份验证标准。 如果已启用&#x200B;**[!UICONTROL Sender ID]**&#x200B;选项，请取消选中相应的框并联系[Adobe客户关怀](https://helpx.adobe.com/cn/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html)。 您的可投放性不会受到影响。
 
@@ -167,7 +167,7 @@ Adobe Campaign过滤此消息以删除变量内容（如ID、日期、电子邮�
 
 >[!NOTE]
 >
->对于Campaign v8托管云服务用户，MX规则和电子邮件流管理作为托管基础架构的一部分由Adobe管理。 如果您需要针对特定用例调整MX设置，请联系Adobe客户关怀。
+>对于Campaign v8 Managed Cloud Services用户，MX规则和电子邮件流管理作为托管基础架构的一部分由Adobe管理。 如果您需要针对特定用例调整MX设置，请联系Adobe客户关怀。
 
 ## 隔离管理 {#quarantine-management}
 
@@ -195,7 +195,7 @@ Adobe Campaign过滤此消息以删除变量内容（如ID、日期、电子邮�
 
 >[!NOTE]
 >
->对于Campaign v8托管云服务用户，重试设置和错误阈值由Adobe根据IP性能和域信誉进行管理。 无需配置。
+>对于Campaign v8 Managed Cloud Services用户，重试设置和错误阈值由Adobe根据IP性能和域信誉进行管理。 无需配置。
 
 ### 数据库清理工作流 {#database-cleanup-workflow}
 
@@ -215,7 +215,7 @@ Adobe Campaign过滤此消息以删除变量内容（如ID、日期、电子邮�
 
 >[!NOTE]
 >
->对于Campaign v8托管云服务用户，数据库清理工作流由Adobe进行监视和管理。
+>对于Campaign v8 Managed Cloud Services用户，数据库清理工作流由Adobe进行监视和管理。
 
 ### 推送通知隔离详情 {#push-quarantine-specifics}
 

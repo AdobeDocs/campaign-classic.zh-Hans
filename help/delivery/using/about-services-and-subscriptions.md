@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: 关于服务和订阅
+title: 服务和订阅
 description: Adobe Campaign中的服务和订阅入门
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '159'
-ht-degree: 5%
+source-wordcount: '219'
+ht-degree: 3%
 ---
-# 关于服务和订阅{#about-services-and-subscriptions}
+# 服务和订阅{#about-services-and-subscriptions}
 
-通过Adobe Campaign，您可以创建和管理新闻稿等信息服务，并管理对这些服务的订阅。 可以并行定义多种服务，例如：特定产品类别、网站主题或区域的专业通讯、各种类型警报消息的订阅和实时通知。 请参阅[管理订阅](managing-subscriptions.md)。
-
-您还可以使投放收件人与其社交或专业网络成员共享。 为此，请在投放中插入相关链接。 然后，您可以跟踪此共享过程以及对相关页面的访问次数。 有关详情，请参阅[病毒式和社交媒体营销](viral-and-social-marketing.md)。
+通过Adobe Campaign，您可以创建和管理新闻稿等信息服务，并管理对这些服务的订阅。 可以并行定义多种服务，例如：特定产品类别、网站主题或区域的专业通讯、各种类型警报消息的订阅和实时通知。
 
 >[!NOTE]
 >
->此功能作为Adobe Campaign的标准功能提供。 可选的社交营销应用程序允许您通过Facebook和X（以前称为Twitter）联系客户和潜在客户。
+>作为从Campaign v7过渡到v8的一部分，Campaign Classic文档集已得到简化和重新组织。 现在，Campaign v8文档集中专门提供了常用功能。
+
+>[!BEGINTABS]
+
+>[!TAB 服务和订阅文档]
+
+要了解有关服务和订阅的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}。
+
+
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB 订阅和共享]
+
+请参阅Campaign v8文档&#x200B;**以了解如何管理投放**&#x200B;的服务、订阅和共享：
+
+* [管理订阅](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：创建和管理信息服务并管理订阅。
+* [病毒营销和社交营销](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：让收件人与其网络共享您的投放并跟踪共享。
+
+
+>[!ENDTABS]

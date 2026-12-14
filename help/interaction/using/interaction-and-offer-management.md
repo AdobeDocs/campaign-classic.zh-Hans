@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 互动和产品建议管理
+title: 互动快速入门
 description: 了解如何根据资格规则将最佳优惠发送给您的联系人
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 2%
 ---
-# 互动和产品建议管理{#interaction-and-offer-management}
-
-
+# 互动快速入门{#interaction-and-offer-management}
 
 交互允许您在与给定联系人（客户或目标）交互期间实时响应，方法是为他们提供单个或多个自适应选件。 例如，这些可以是简单的通信消息、针对一个或多个产品或服务的特别优惠。
 

@@ -37,9 +37,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '368'
 ht-degree: 3%
 ---
 # 关于直邮渠道{#about-direct-mail-channel}
@@ -67,15 +67,15 @@ ht-degree: 3%
 请参阅Campaign v8文档&#x200B;**以了解与电子邮件投放创建和受众定义**&#x200B;相关的关键步骤：
 
 * [创建直邮投放](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#creating-a-direct-mail-delivery){target="_blank"}：了解创建直邮投放所需的不同步骤。
-* [定义直邮受众](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#creating-a-direct-mail-delivery网站#defining-the-direct-mail-audience){target="_blank"}：了解如何通过标识定向的用户档案来定义直邮投放的受众。
-* [定义直邮内容](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#creating-a-direct-mail-delivery网站#defining-the-direct-mail-content){target="_blank"}：了解如何定义直邮投放的内容，包括个性化元素和数据字段。
+* [定义直邮受众](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#defining-the-direct-mail-audience){target="_blank"}：了解如何通过标识定向的用户档案来定义直邮投放的受众。
+* [定义直邮内容](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#defining-the-direct-mail-content){target="_blank"}：了解如何定义直邮投放的内容，包括个性化元素和数据字段。
 
 >[!TAB 直邮验证并发送]
 
 请参阅Campaign v8文档&#x200B;**，了解如何验证和发送直邮投放**：
 
-* [验证投放](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#creating-a-direct-mail-delivery网站#validating){target="_blank"}：了解如何检查分析结果和输出文件的内容。
-* [发送投放](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#creating-a-direct-mail-delivery网站#start-delivery){target="_blank"}：通过生成提取文件了解如何发送直邮投放。
+* [验证投放](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#validating){target="_blank"}：了解如何检查分析结果和输出文件的内容。
+* [发送投放](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=zh-Hans#start-delivery){target="_blank"}：通过生成提取文件了解如何发送直邮投放。
 
 
 

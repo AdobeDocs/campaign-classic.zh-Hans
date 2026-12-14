@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 编辑表单
+title: 输入表单
 description: 编辑表单
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
-ht-degree: 4%
+ht-degree: 12%
 ---
 
-# 编辑表单{#editing-forms}
+# 输入表单{#editing-forms}
 
 营销人员和操作员使用输入表单来创建、修改和预览记录。 Forms显示信息的可视化表示形式。
 

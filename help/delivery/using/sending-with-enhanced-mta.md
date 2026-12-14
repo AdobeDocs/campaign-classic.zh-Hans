@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1446'
 ht-degree: 1%
@@ -144,7 +144,7 @@ Campaign **[!UICONTROL Delivery log qualification]**&#x200B;表中的退回限�
 >
 >增强MTA符合SMTP退回的条件，并以映射到Campaign退回原因和资格的退回代码的形式将该条件发送回Campaign。
 
-有关退回资格的详细信息，请参阅[此部分](delivery-failures-quarantine.md#bounce-mail-qualification)。
+有关退回资格的详细信息，请参阅[此部分](delivery-failures-quarantine.md#bounce-mail-qualification-management)。
 
 ### 投放
 
@@ -181,11 +181,11 @@ DKIM（域名识别邮件）电子邮件身份验证签名由Enhanced MTA完成�
 
 在电子邮件投放[仪表板](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}的&#x200B;**[!UICONTROL Summary]**&#x200B;视图中，**[!UICONTROL Success]**&#x200B;百分比从100%开始，然后在投放[有效期](communication-channels.md)内逐步下降，因为软退回和硬退回会从Enhanced MTA报告回Campaign。
 
-事实上，一旦消息成功地从Campaign中继到增强型MTA，在[发送日志](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"}中，所有消息都会显示为&#x200B;**[!UICONTROL Sent]**。 除非或直到该消息的[退回](delivery-failures-quarantine.md#delivery-failure-types-and-reasons)从Enhanced MTA传回Campaign，否则它们将保持该状态。
+事实上，一旦消息成功地从Campaign中继到增强型MTA，在[发送日志](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"}中，所有消息都会显示为&#x200B;**[!UICONTROL Sent]**。 除非或直到该消息的[退回](delivery-failures-quarantine.md#understanding-delivery-failures)从Enhanced MTA传回Campaign，否则它们将保持该状态。
 
 当从增强型MTA报告硬退回邮件时，其状态从&#x200B;**[!UICONTROL Sent]**&#x200B;更改为&#x200B;**[!UICONTROL Failed]**，**[!UICONTROL Success]**&#x200B;百分比相应减少。
 
-从Enhanced MTA报告软退回邮件时，它们仍显示为&#x200B;**[!UICONTROL Sent]**，并且&#x200B;**[!UICONTROL Success]**&#x200B;百分比尚未更新。 然后，软退回邮件在投放有效期内将重试[&#128279;](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)：
+从Enhanced MTA报告软退回邮件时，它们仍显示为&#x200B;**[!UICONTROL Sent]**，并且&#x200B;**[!UICONTROL Success]**&#x200B;百分比尚未更新。 然后，软退回邮件在投放有效期内将重试[&#128279;](communication-channels.md)：
 
 * 如果在有效期结束前重试成功，则消息状态将保留为&#x200B;**[!UICONTROL Sent]**，**[!UICONTROL Success]**&#x200B;百分比将保持不变。
 

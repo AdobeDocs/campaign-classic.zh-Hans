@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1002'
 ht-degree: 3%
@@ -111,8 +111,8 @@ ht-degree: 3%
 **对于内部部署安装**，以下是有关可投放性监视的其他准则：
 
 * 定期检查整个平台的[投放吞吐量](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"}（Campaign v8文档），以验证它是否与原始设置一致。
-* 检查投放模板中是否正确设置了[重试](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)（重试期间为30分钟，重试次数超过20次）。
-* 定期验证[退回](delivery-failures-quarantine.md#bounce-mail-management)邮箱是否可访问，以及帐户是否即将过期。
+* 检查投放模板中是否正确设置了[重试](communication-channels.md)（重试期间为30分钟，重试次数超过20次）。
+* 定期验证[退回](delivery-failures-quarantine.md#bounce-mail-config)邮箱是否可访问，以及帐户是否即将过期。
 * 检查可从[投放仪表板](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}访问的每个投放吞吐量，以确保其与投放内容的有效性一致（例如，“闪速销售”应以分钟而不是天投放）。
 * 使用波次时，请确保在触发下一个波次之前，每个波次都有足够的时间完成。
 * 检查错误数和新的[隔离](delivery-failures-quarantine.md)与其他投放是否一致。
@@ -122,7 +122,7 @@ ht-degree: 3%
 
 在&#x200B;**混合/内部部署**&#x200B;中遇到投放问题时可以执行特定操作：
 
-* [可投放性问题](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [可投放性问题](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [图像显示问题](../../production/using/image-display-issues.md)
 * [投放性能问题](delivery-performance-troubleshooting.md)
 * [临时文件问题](../../production/using/temporary-files.md) — 仅&#x200B;*内部部署客户*

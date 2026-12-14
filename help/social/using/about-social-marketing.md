@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 关于社交媒体营销
+title: 与社交媒体集成
 description: 了解如何使用Campaign通过Twitter与客户互动
 feature: Social Marketing
 audience: social
@@ -23,12 +23,12 @@ subfeature_v2:
     internal-label: Twitter integration
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '99'
-ht-degree: 15%
+source-wordcount: '101'
+ht-degree: 16%
 ---
-# 关于社交媒体营销{#about-social-marketing}
+# 与社交媒体集成{#about-social-marketing}
 
 用于管理社交网络的&#x200B;**管理社交网络** （社交营销）应用程序允许您通过X（以前称为Twitter）与客户和潜在客户进行交互。
 

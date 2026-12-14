@@ -2,7 +2,6 @@
 product: campaign
 title: Campaign中的收件箱呈现
 description: 了解如何捕获电子邮件渲染并在专用报告中提供它们
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Inbox Rendering, Monitoring, Email Rendering
 role: User
 exl-id: a3294e70-ac96-4e51-865f-b969624528ce
@@ -44,10 +43,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '312'
-ht-degree: 8%
+source-wordcount: '285'
+ht-degree: 3%
 ---
 # 收件箱呈现{#inbox-rendering}
 
@@ -59,9 +58,7 @@ Adobe Campaign利用[Litmus](https://litmus.com/email-testing)基于Web的电子
 >
 >[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 
-## 正在激活收件箱呈现 {#activating-inbox-rendering}
-
-[!BADGE 内部部署和混合]{type=Caution url="https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/architecture-and-hosting-models/hosting-models-lp/hosting-models.html?lang=zh-Hans" tooltip="仅适用于内部部署和混合部署"}
+## 内部部署和混合激活 {#on-premise-hybrid-activation}
 
 对于托管和混合客户端，收件箱呈现由Adobe技术支持和顾问在您的实例上配置。 有关更多信息，请与您的Adobe客户经理联系。
 
