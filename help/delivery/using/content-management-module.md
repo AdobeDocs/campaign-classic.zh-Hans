@@ -39,31 +39,31 @@ ht-degree: 1%
 
 >[!TAB 内容管理文档]
 
-要了解有关内容管理模块的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}。
+要了解有关内容管理模块的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}。
 
 
-[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
 
 
 >[!TAB 内容设计]
 
 请参阅Campaign v8文档&#x200B;**以了解如何设计内容**：
 
-* [内容管理器资源和原则](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}：模块的资源和原则。
-* [在Campaign中使用数据架构](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}：创建内容的数据架构。
-* [输入表单](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}：创建用于输入内容的输入表单。
-* [格式化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}：使用JavaScript模板和XSL样式表格式化内容。
-* [扩充内容](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}：使用查询和链接表扩充内容。
+* [内容管理器资源和原则](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}：模块的资源和原则。
+* [在Campaign中使用数据架构](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}：创建内容的数据架构。
+* [输入表单](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}：创建用于输入内容的输入表单。
+* [格式化](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}：使用JavaScript模板和XSL样式表格式化内容。
+* [扩充内容](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}：使用查询和链接表扩充内容。
 
 
 >[!TAB 内容发布]
 
 请参阅Campaign v8文档&#x200B;**以了解如何发布和使用内容**：
 
-* [发布模板](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}：创建发布模板。
-* [使用内容模板](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}：从内容模板创建投放。
-* [用例：创建内容管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}：创建从内容分析到内容交付的内容管理。
-* [通过工作流实现自动化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}：通过工作流实现内容的创建、编辑和发布自动化。
+* [发布模板](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}：创建发布模板。
+* [使用内容模板](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}：从内容模板创建投放。
+* [用例：创建内容管理](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}：创建从内容分析到内容交付的内容管理。
+* [通过工作流实现自动化](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}：通过工作流实现内容的创建、编辑和发布自动化。
 
 
 >[!ENDTABS]

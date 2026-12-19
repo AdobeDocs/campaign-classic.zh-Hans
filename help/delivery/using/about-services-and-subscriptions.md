@@ -51,18 +51,18 @@ ht-degree: 3%
 
 >[!TAB 服务和订阅文档]
 
-要了解有关服务和订阅的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}。
+要了解有关服务和订阅的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}。
 
 
-[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB 订阅和共享]
 
 请参阅Campaign v8文档&#x200B;**以了解如何管理投放**&#x200B;的服务、订阅和共享：
 
-* [管理订阅](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：创建和管理信息服务并管理订阅。
-* [病毒营销和社交营销](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：让收件人与其网络共享您的投放并跟踪共享。
+* [管理订阅](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：创建和管理信息服务并管理订阅。
+* [病毒营销和社交营销](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：让收件人与其网络共享您的投放并跟踪共享。
 
 
 >[!ENDTABS]

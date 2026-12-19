@@ -122,7 +122,7 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;启动两个收件人配�
 
 ## 订阅服务 {#subscribing-to-a-service}
 
-大多数情况下，收件人会通过专用的登陆页面订阅新闻稿，如[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}中所述。 但是，可以手动订阅服务（新闻稿或病毒式服务）的已过滤收件人的用户档案。 操作步骤：
+大多数情况下，收件人会通过专用的登陆页面订阅新闻稿，如[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}中所述。 但是，可以手动订阅服务（新闻稿或病毒式服务）的已过滤收件人的用户档案。 操作步骤：
 
 1. 选择您想要订阅的收件人，然后单击鼠标右键。
 1. 选择 **[!UICONTROL Actions > Subscribe selection to a service]**。
@@ -152,4 +152,4 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;启动两个收件人配�
 
 >[!NOTE]
 >
->如需有关创建和配置信息服务的详细信息，请参阅[此页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}。
+>如需有关创建和配置信息服务的详细信息，请参阅[此页面](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}。

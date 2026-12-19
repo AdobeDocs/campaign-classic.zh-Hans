@@ -158,7 +158,7 @@ ht-degree: 8%
   </tr> 
   <tr> 
    <td> 内容管理器<br /> </td> 
-   <td> 创建定期新闻稿或网站，然后验证并发布消息。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">了解更多</a> <br /> </td> 
+   <td> 创建定期新闻稿或网站，然后验证并发布消息。 <a href="https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">了解更多</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

@@ -39,32 +39,32 @@ A/B测试允许您向群体样本发送多个版本的投放，然后将最佳�
 
 >[!TAB A/B测试文档]
 
-要了解有关A/B测试的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}。
+要了解有关A/B测试的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}。
 
 
-[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
 >[!TAB A/B测试用例：准备]
 
 请参阅Campaign v8文档&#x200B;**以了解如何配置A/B测试并准备用例**：
 
-* [配置A/B测试](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}：配置A/B测试。
-* [关于此用例](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}：通过定位工作流比较两个电子邮件投放内容。
-* [创建定位工作流](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}：用例的步骤1。
-* [配置群体示例](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}：用例的步骤2。
-* [创建投放模板](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}：用例的步骤3。
+* [配置A/B测试](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}：配置A/B测试。
+* [关于此用例](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}：通过定位工作流比较两个电子邮件投放内容。
+* [创建定位工作流](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}：用例的步骤1。
+* [配置群体示例](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}：用例的步骤2。
+* [创建投放模板](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}：用例的步骤3。
 
 
 >[!TAB A/B测试用例：发送和结果]
 
 请参阅这些页面以完成Campaign v8文档&#x200B;**中的用例**：
 
-* [配置投放](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}：用例的步骤4。
-* [创建脚本](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}：用例的步骤5。
-* [定义最终投放](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}：用例的步骤6。
-* [启动工作流](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}：用例的步骤7。
-* [分析结果](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}：用例的步骤8。
+* [配置投放](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}：用例的步骤4。
+* [创建脚本](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}：用例的步骤5。
+* [定义最终投放](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}：用例的步骤6。
+* [启动工作流](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}：用例的步骤7。
+* [分析结果](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}：用例的步骤8。
 
 
 >[!ENDTABS]
