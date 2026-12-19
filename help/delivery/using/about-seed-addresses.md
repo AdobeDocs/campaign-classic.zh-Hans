@@ -49,8 +49,8 @@ ht-degree: 3%
 
 请参阅Campaign v8文档&#x200B;**以了解如何使用种子地址**：
 
-* [用例：根据条件选择种子地址](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}：根据特定选择条件选择种子地址。
-* [用例：配置字段替换](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}：使用收件人列表中的值填充种子地址的空字段。
+* [用例：根据条件选择种子地址](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}：根据特定选择条件选择种子地址。
+* [用例：配置字段替换](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}：使用收件人列表中的值填充种子地址的空字段。
 
 
 >[!ENDTABS]
